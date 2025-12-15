@@ -1,0 +1,264 @@
+{
+  "app_info": {
+    "app_id": 1092799236,
+    "app_name": "Yuka - Food & Cosmetic Scanner",
+    "category": "healthfitness",
+    "level": "top"
+  },
+  "observed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": true,
+    "diagnostics": false,
+    "sensitive_info": true
+  },
+  "claimed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": false,
+    "device_id": false,
+    "user_id": false,
+    "contact_info": false,
+    "usage_data": true,
+    "diagnostics": true
+  },
+  "discrepancies": [
+    {
+      "category": "identifiers",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects identifiers but doesn't disclose in privacy label"
+    },
+    {
+      "category": "device_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects device id but doesn't disclose in privacy label"
+    },
+    {
+      "category": "user_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects user id but doesn't disclose in privacy label"
+    },
+    {
+      "category": "contact_info",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects contact info but doesn't disclose in privacy label"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    },
+    {
+      "category": "sensitive_info",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects sensitive info but doesn't disclose in privacy label"
+    }
+  ],
+  "under_reporting": [
+    {
+      "category": "identifiers",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects identifiers but doesn't disclose in privacy label"
+    },
+    {
+      "category": "device_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects device id but doesn't disclose in privacy label"
+    },
+    {
+      "category": "user_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects user id but doesn't disclose in privacy label"
+    },
+    {
+      "category": "contact_info",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects contact info but doesn't disclose in privacy label"
+    },
+    {
+      "category": "sensitive_info",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects sensitive info but doesn't disclose in privacy label"
+    },
+    {
+      "category": "sensitive_info",
+      "observed": true,
+      "claimed": false,
+      "severity": "CRITICAL",
+      "description": "Password transmitted in network traffic - security risk!"
+    }
+  ],
+  "over_claiming": [
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "detection_details": {
+    "identifiers": [
+      {
+        "label": "device_branding",
+        "count": 51,
+        "examples": [
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.x-client-version"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.user-agent"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.x-client-version"
+          }
+        ]
+      },
+      {
+        "label": "device_info",
+        "count": 62,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "request.headers.x-firebase-appcheck"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.user-agent"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.body"
+          }
+        ]
+      },
+      {
+        "label": "UUID",
+        "count": 12,
+        "examples": [
+          {
+            "label": "UUID",
+            "match": "23BD81B1-0C85-482A-98AE-C170E89669F6",
+            "path": "request.body"
+          },
+          {
+            "label": "UUID",
+            "match": "23BD81B1-0C85-482A-98AE-C170E89669F6",
+            "path": "request.body"
+          },
+          {
+            "label": "UUID",
+            "match": "23BD81B1-0C85-482A-98AE-C170E89669F6",
+            "path": "request.body"
+          }
+        ]
+      }
+    ],
+    "contact_info": [
+      {
+        "label": "name",
+        "count": 1,
+        "examples": [
+          {
+            "label": "name",
+            "match": "Rose",
+            "path": "request.body"
+          }
+        ]
+      },
+      {
+        "label": "email",
+        "count": 3,
+        "examples": [
+          {
+            "label": "email",
+            "match": "cwrutesting123@gmail.com",
+            "path": "request.body"
+          },
+          {
+            "label": "email",
+            "match": "cwrutesting123@gmail.com",
+            "path": "request.body"
+          },
+          {
+            "label": "email",
+            "match": "cwrutesting123@gmail.com",
+            "path": "request.body"
+          }
+        ]
+      }
+    ],
+    "usage_data": [
+      {
+        "label": "major_brands",
+        "count": 37,
+        "examples": [
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "request.url"
+          },
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "request.body"
+          },
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "response.headers.content-security-policy-report-only"
+          }
+        ]
+      }
+    ],
+    "sensitive_info": [
+      {
+        "label": "password",
+        "count": 1,
+        "examples": [
+          {
+            "label": "password",
+            "match": "***REDACTED***",
+            "path": "request.body",
+            "severity": "CRITICAL"
+          }
+        ]
+      }
+    ]
+  }
+}

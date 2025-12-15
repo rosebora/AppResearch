@@ -1,0 +1,165 @@
+{
+  "app_info": {
+    "app_id": 302584613,
+    "app_name": "Amazon Kindle",
+    "category": "books",
+    "level": "top"
+  },
+  "observed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": true,
+    "diagnostics": false,
+    "sensitive_info": false
+  },
+  "claimed": {
+    "location_precise": false,
+    "location_coarse": true,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": true,
+    "diagnostics": true
+  },
+  "discrepancies": [
+    {
+      "category": "location_coarse",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location coarse but not detected in network traffic"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "under_reporting": [],
+  "over_claiming": [
+    {
+      "category": "location_coarse",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location coarse but not detected in network traffic"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "detection_details": {
+    "identifiers": [
+      {
+        "label": "device_branding",
+        "count": 94,
+        "examples": [
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.Cookie"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.Cookie"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.Cookie"
+          }
+        ]
+      },
+      {
+        "label": "UUID",
+        "count": 284,
+        "examples": [
+          {
+            "label": "UUID",
+            "match": "849deb05-b7ab-4cc0-86f3-c48f512def6f",
+            "path": "request.body"
+          },
+          {
+            "label": "UUID",
+            "match": "b787085e-00fe-4fad-b3fd-798a1d7ed26f",
+            "path": "response.headers.x-amzn-RequestId"
+          },
+          {
+            "label": "UUID",
+            "match": "0bd30e0c-3678-4d02-accb-1bcf7162e2c9",
+            "path": "request.body"
+          }
+        ]
+      },
+      {
+        "label": "device_info",
+        "count": 212,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.User-Agent"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.Cookie"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.body"
+          }
+        ]
+      }
+    ],
+    "contact_info": [
+      {
+        "label": "name",
+        "count": 1,
+        "examples": [
+          {
+            "label": "name",
+            "match": "Rose",
+            "path": "request.body"
+          }
+        ]
+      }
+    ],
+    "usage_data": [
+      {
+        "label": "major_brands",
+        "count": 1087,
+        "examples": [
+          {
+            "label": "major_brands",
+            "match": "amazon",
+            "path": "request.url"
+          },
+          {
+            "label": "major_brands",
+            "match": "amazon",
+            "path": "request.headers.Host"
+          },
+          {
+            "label": "major_brands",
+            "match": "amazon",
+            "path": "request.headers.Origin"
+          }
+        ]
+      }
+    ]
+  }
+}

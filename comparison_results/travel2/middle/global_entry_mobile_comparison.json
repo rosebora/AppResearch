@@ -1,0 +1,57 @@
+{
+  "app_info": {
+    "app_id": 6446152466,
+    "app_name": "Global Entry Mobile",
+    "category": "travel2",
+    "level": "middle"
+  },
+  "observed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": false,
+    "contact_info": false,
+    "usage_data": false,
+    "diagnostics": false,
+    "sensitive_info": false
+  },
+  "claimed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": false,
+    "contact_info": false,
+    "usage_data": false,
+    "diagnostics": false
+  },
+  "discrepancies": [],
+  "under_reporting": [],
+  "over_claiming": [],
+  "detection_details": {
+    "identifiers": [
+      {
+        "label": "device_info",
+        "count": 5,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "response.headers.authorization"
+          },
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "response.headers.set-cookie"
+          },
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "request.headers.cookie"
+          }
+        ]
+      }
+    ]
+  }
+}

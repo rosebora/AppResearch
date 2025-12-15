@@ -1,0 +1,222 @@
+{
+  "app_info": {
+    "app_id": 1438652819,
+    "app_name": "Chirp Audiobooks",
+    "category": "books",
+    "level": "middle"
+  },
+  "observed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": true,
+    "diagnostics": false,
+    "sensitive_info": true
+  },
+  "claimed": {
+    "location_precise": false,
+    "location_coarse": true,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": true,
+    "diagnostics": true
+  },
+  "discrepancies": [
+    {
+      "category": "location_coarse",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location coarse but not detected in network traffic"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    },
+    {
+      "category": "sensitive_info",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects sensitive info but doesn't disclose in privacy label"
+    }
+  ],
+  "under_reporting": [
+    {
+      "category": "sensitive_info",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects sensitive info but doesn't disclose in privacy label"
+    },
+    {
+      "category": "sensitive_info",
+      "observed": true,
+      "claimed": false,
+      "severity": "CRITICAL",
+      "description": "Password transmitted in network traffic - security risk!"
+    }
+  ],
+  "over_claiming": [
+    {
+      "category": "location_coarse",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location coarse but not detected in network traffic"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "detection_details": {
+    "identifiers": [
+      {
+        "label": "device_info",
+        "count": 39,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "response.headers.content-security-policy"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.x-mask-client-info"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.x-mme-client-info"
+          }
+        ]
+      },
+      {
+        "label": "UUID",
+        "count": 164,
+        "examples": [
+          {
+            "label": "UUID",
+            "match": "5efd4d23-5ddc-47a3-ae52-02322c335b09",
+            "path": "response.headers.x-apple-request-uuid"
+          },
+          {
+            "label": "UUID",
+            "match": "C240CC8B-237A-48AA-A693-68254CC1B358",
+            "path": "request.body"
+          },
+          {
+            "label": "UUID",
+            "match": "7C3E9A6A-95CD-3238-9C10-088FCA2158D8",
+            "path": "request.body"
+          }
+        ]
+      },
+      {
+        "label": "device_branding",
+        "count": 8,
+        "examples": [
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.osPlatform"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.User-Agent"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.body"
+          }
+        ]
+      }
+    ],
+    "contact_info": [
+      {
+        "label": "email",
+        "count": 4,
+        "examples": [
+          {
+            "label": "email",
+            "match": "cwrutesting123@gmail.com",
+            "path": "request.body"
+          },
+          {
+            "label": "email",
+            "match": "cwrutesting123@gmail.com",
+            "path": "request.body"
+          },
+          {
+            "label": "email",
+            "match": "cwrutesting123@gmail.com",
+            "path": "request.body"
+          }
+        ]
+      },
+      {
+        "label": "name",
+        "count": 1,
+        "examples": [
+          {
+            "label": "name",
+            "match": "Rose",
+            "path": "request.body"
+          }
+        ]
+      }
+    ],
+    "usage_data": [
+      {
+        "label": "major_brands",
+        "count": 738,
+        "examples": [
+          {
+            "label": "major_brands",
+            "match": "facebook",
+            "path": "request.url"
+          },
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "request.headers.user-agent"
+          },
+          {
+            "label": "major_brands",
+            "match": "facebook",
+            "path": "response.headers.reporting-endpoints"
+          }
+        ]
+      }
+    ],
+    "sensitive_info": [
+      {
+        "label": "password",
+        "count": 1,
+        "examples": [
+          {
+            "label": "password",
+            "match": "***REDACTED***",
+            "path": "request.body",
+            "severity": "CRITICAL"
+          }
+        ]
+      }
+    ]
+  }
+}

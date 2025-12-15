@@ -1,0 +1,195 @@
+{
+  "app_info": {
+    "app_id": 6510931792,
+    "app_name": "Norwegian Cruise Line",
+    "category": "travel2",
+    "level": "middle"
+  },
+  "observed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": false,
+    "usage_data": true,
+    "diagnostics": false,
+    "sensitive_info": false
+  },
+  "claimed": {
+    "location_precise": false,
+    "location_coarse": true,
+    "identifiers": true,
+    "device_id": false,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": false,
+    "diagnostics": true
+  },
+  "discrepancies": [
+    {
+      "category": "location_coarse",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location coarse but not detected in network traffic"
+    },
+    {
+      "category": "device_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects device id but doesn't disclose in privacy label"
+    },
+    {
+      "category": "contact_info",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims contact info but not detected in network traffic"
+    },
+    {
+      "category": "usage_data",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects usage data but doesn't disclose in privacy label"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "under_reporting": [
+    {
+      "category": "device_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects device id but doesn't disclose in privacy label"
+    },
+    {
+      "category": "usage_data",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects usage data but doesn't disclose in privacy label"
+    }
+  ],
+  "over_claiming": [
+    {
+      "category": "location_coarse",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location coarse but not detected in network traffic"
+    },
+    {
+      "category": "contact_info",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims contact info but not detected in network traffic"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "detection_details": {
+    "identifiers": [
+      {
+        "label": "UUID",
+        "count": 102,
+        "examples": [
+          {
+            "label": "UUID",
+            "match": "cc0626e6-482e-4ba7-b0f2-a2ed99a84865",
+            "path": "request.url"
+          },
+          {
+            "label": "UUID",
+            "match": "5688F040-C330-4783-BC0A-E636372A8E65",
+            "path": "request.body"
+          },
+          {
+            "label": "UUID",
+            "match": "A36ED9F7-4866-4342-89DC-29396F9B81C4",
+            "path": "response.headers.x-request-id"
+          }
+        ]
+      },
+      {
+        "label": "device_info",
+        "count": 87,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.body"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.body"
+          },
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "request.headers.cookie"
+          }
+        ]
+      },
+      {
+        "label": "device_branding",
+        "count": 13,
+        "examples": [
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.body"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.body"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.X-NewRelic-OS-Name"
+          }
+        ]
+      }
+    ],
+    "usage_data": [
+      {
+        "label": "major_brands",
+        "count": 273,
+        "examples": [
+          {
+            "label": "major_brands",
+            "match": "adobe",
+            "path": "request.url"
+          },
+          {
+            "label": "major_brands",
+            "match": "adobe",
+            "path": "request.body"
+          },
+          {
+            "label": "major_brands",
+            "match": "adobe",
+            "path": "request.url"
+          }
+        ]
+      }
+    ]
+  }
+}

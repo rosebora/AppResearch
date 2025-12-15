@@ -1,0 +1,197 @@
+{
+  "app_info": {
+    "app_id": 1057374139,
+    "app_name": "Novel Effect: Read Aloud Books",
+    "category": "books",
+    "level": "bottom"
+  },
+  "observed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": true,
+    "diagnostics": false,
+    "sensitive_info": false
+  },
+  "claimed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": false,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": true,
+    "diagnostics": true
+  },
+  "discrepancies": [
+    {
+      "category": "device_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects device id but doesn't disclose in privacy label"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "under_reporting": [
+    {
+      "category": "device_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects device id but doesn't disclose in privacy label"
+    }
+  ],
+  "over_claiming": [
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "detection_details": {
+    "identifiers": [
+      {
+        "label": "device_info",
+        "count": 66,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.referer"
+          },
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "request.headers.cookie"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.body"
+          }
+        ]
+      },
+      {
+        "label": "device_branding",
+        "count": 35,
+        "examples": [
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.referer"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.body"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.referer"
+          }
+        ]
+      },
+      {
+        "label": "UUID",
+        "count": 90,
+        "examples": [
+          {
+            "label": "UUID",
+            "match": "0AAF9D65-5E4D-4976-BA76-E5A54EACD961",
+            "path": "request.body"
+          },
+          {
+            "label": "UUID",
+            "match": "D489162B-3EB0-4496-9003-5995E2B41E3E",
+            "path": "request.body"
+          },
+          {
+            "label": "UUID",
+            "match": "941C6BAF-18AE-48C8-9BFE-E232637EAF9D",
+            "path": "request.body"
+          }
+        ]
+      }
+    ],
+    "contact_info": [
+      {
+        "label": "name",
+        "count": 5,
+        "examples": [
+          {
+            "label": "name",
+            "match": "Jane Smith",
+            "path": "request.body"
+          },
+          {
+            "label": "name",
+            "match": "Jane Smith",
+            "path": "request.body"
+          },
+          {
+            "label": "name",
+            "match": "Jane Smith",
+            "path": "request.body"
+          }
+        ]
+      },
+      {
+        "label": "email",
+        "count": 5,
+        "examples": [
+          {
+            "label": "email",
+            "match": "cwrutesting123@gmail.com",
+            "path": "request.body"
+          },
+          {
+            "label": "email",
+            "match": "cwrutesting123@gmail.com",
+            "path": "request.body"
+          },
+          {
+            "label": "email",
+            "match": "cwrutesting123@gmail.com",
+            "path": "request.body"
+          }
+        ]
+      }
+    ],
+    "usage_data": [
+      {
+        "label": "major_brands",
+        "count": 339,
+        "examples": [
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "request.url"
+          },
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "request.headers.origin"
+          },
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "request.headers.user-agent"
+          }
+        ]
+      }
+    ]
+  }
+}

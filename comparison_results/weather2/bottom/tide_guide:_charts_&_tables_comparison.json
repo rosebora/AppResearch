@@ -1,0 +1,242 @@
+{
+  "app_info": {
+    "app_id": 1406371071,
+    "app_name": "Tide Guide: Charts & Tables",
+    "category": "weather2",
+    "level": "bottom"
+  },
+  "observed": {
+    "location_precise": true,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": false,
+    "usage_data": true,
+    "diagnostics": false,
+    "sensitive_info": false
+  },
+  "claimed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": false,
+    "device_id": false,
+    "user_id": false,
+    "contact_info": false,
+    "usage_data": true,
+    "diagnostics": true
+  },
+  "discrepancies": [
+    {
+      "category": "location_precise",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects location precise but doesn't disclose in privacy label"
+    },
+    {
+      "category": "identifiers",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects identifiers but doesn't disclose in privacy label"
+    },
+    {
+      "category": "device_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects device id but doesn't disclose in privacy label"
+    },
+    {
+      "category": "user_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects user id but doesn't disclose in privacy label"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "under_reporting": [
+    {
+      "category": "location_precise",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects location precise but doesn't disclose in privacy label"
+    },
+    {
+      "category": "identifiers",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects identifiers but doesn't disclose in privacy label"
+    },
+    {
+      "category": "device_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects device id but doesn't disclose in privacy label"
+    },
+    {
+      "category": "user_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects user id but doesn't disclose in privacy label"
+    }
+  ],
+  "over_claiming": [
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "detection_details": {
+    "location": [
+      {
+        "label": "location",
+        "count": 3,
+        "examples": [
+          {
+            "label": "location",
+            "precision": "precise",
+            "match": "41.50353262127336,-81.63809111937579",
+            "path": "request.body"
+          },
+          {
+            "label": "location",
+            "precision": "precise",
+            "match": "41.50353262127336,-81.63809111937579",
+            "path": "request.body"
+          },
+          {
+            "label": "location",
+            "precision": "precise",
+            "match": "41.50353262127336,-81.63809111937579",
+            "path": "request.body"
+          }
+        ]
+      }
+    ],
+    "identifiers": [
+      {
+        "label": "device_branding",
+        "count": 58,
+        "examples": [
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.osPlatform"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.User-Agent"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.pico-version"
+          }
+        ]
+      },
+      {
+        "label": "device_info",
+        "count": 89,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.User-Agent"
+          },
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "request.headers.X-Apple-ActionSignature2"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.osVersion"
+          }
+        ]
+      },
+      {
+        "label": "UUID",
+        "count": 76,
+        "examples": [
+          {
+            "label": "UUID",
+            "match": "C240CC8B-237A-48AA-A693-68254CC1B358",
+            "path": "request.body"
+          },
+          {
+            "label": "UUID",
+            "match": "0CDABCEF-E141-4EFF-B8D4-F6F88C0429B4",
+            "path": "request.headers.pico-client-id"
+          },
+          {
+            "label": "UUID",
+            "match": "63311F9B-9FE5-427A-A34C-A1610A274AFF",
+            "path": "request.headers.sesame-request-id"
+          }
+        ]
+      }
+    ],
+    "usage_data": [
+      {
+        "label": "major_brands",
+        "count": 28,
+        "examples": [
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "response.headers.Server"
+          },
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "response.headers.via"
+          },
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "response.headers.server"
+          }
+        ]
+      },
+      {
+        "label": "temperature_units",
+        "count": 6,
+        "examples": [
+          {
+            "label": "temperature_units",
+            "match": "F",
+            "path": "request.body"
+          },
+          {
+            "label": "temperature_units",
+            "match": "F",
+            "path": "request.body"
+          },
+          {
+            "label": "temperature_units",
+            "match": "F",
+            "path": "request.body"
+          }
+        ]
+      }
+    ]
+  }
+}

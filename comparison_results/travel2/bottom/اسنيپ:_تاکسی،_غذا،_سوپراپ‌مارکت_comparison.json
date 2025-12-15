@@ -1,0 +1,227 @@
+{
+  "app_info": {
+    "app_id": 996370173,
+    "app_name": "اسنيپ: تاکسی، غذا، سوپراپ‌مارکت",
+    "category": "travel2",
+    "level": "bottom"
+  },
+  "observed": {
+    "location_precise": true,
+    "location_coarse": true,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": false,
+    "usage_data": true,
+    "diagnostics": false,
+    "sensitive_info": false
+  },
+  "claimed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": false,
+    "contact_info": false,
+    "usage_data": false,
+    "diagnostics": false
+  },
+  "discrepancies": [
+    {
+      "category": "location_precise",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects location precise but doesn't disclose in privacy label"
+    },
+    {
+      "category": "location_coarse",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects location coarse but doesn't disclose in privacy label"
+    },
+    {
+      "category": "user_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects user id but doesn't disclose in privacy label"
+    },
+    {
+      "category": "usage_data",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects usage data but doesn't disclose in privacy label"
+    }
+  ],
+  "under_reporting": [
+    {
+      "category": "location_precise",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects location precise but doesn't disclose in privacy label"
+    },
+    {
+      "category": "location_coarse",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects location coarse but doesn't disclose in privacy label"
+    },
+    {
+      "category": "user_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects user id but doesn't disclose in privacy label"
+    },
+    {
+      "category": "usage_data",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects usage data but doesn't disclose in privacy label"
+    }
+  ],
+  "over_claiming": [],
+  "detection_details": {
+    "location": [
+      {
+        "label": "location",
+        "count": 14,
+        "examples": [
+          {
+            "label": "location",
+            "precision": "precise",
+            "match": "41.50353262127336,-81.63809111937579",
+            "path": "request.body"
+          },
+          {
+            "label": "location",
+            "precision": "coarse",
+            "match": "41.5061,-81.6111",
+            "path": "request.body"
+          },
+          {
+            "label": "location",
+            "precision": "precise",
+            "match": "41.503533,-81.638091",
+            "path": "request.body"
+          }
+        ]
+      }
+    ],
+    "identifiers": [
+      {
+        "label": "device_branding",
+        "count": 48,
+        "examples": [
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.osPlatform"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.User-Agent"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.osPlatform"
+          }
+        ]
+      },
+      {
+        "label": "device_info",
+        "count": 300,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.User-Agent"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.osVersion"
+          },
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "request.body"
+          }
+        ]
+      },
+      {
+        "label": "UUID",
+        "count": 404,
+        "examples": [
+          {
+            "label": "UUID",
+            "match": "90E4FD08-8009-4BA2-940C-4FABF7AD1EA5",
+            "path": "request.body"
+          },
+          {
+            "label": "UUID",
+            "match": "90E4FD08-8009-4BA2-940C-4FABF7AD1EA5",
+            "path": "request.body"
+          },
+          {
+            "label": "UUID",
+            "match": "29633075-3DD6-4024-9175-66CF44DBB17F",
+            "path": "request.body"
+          }
+        ]
+      }
+    ],
+    "usage_data": [
+      {
+        "label": "major_brands",
+        "count": 400,
+        "examples": [
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "response.headers.Server"
+          },
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "response.headers.Server"
+          },
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "request.body"
+          }
+        ]
+      },
+      {
+        "label": "temperature_units",
+        "count": 104,
+        "examples": [
+          {
+            "label": "temperature_units",
+            "match": "C",
+            "path": "request.body"
+          },
+          {
+            "label": "temperature_units",
+            "match": "f",
+            "path": "request.body"
+          },
+          {
+            "label": "temperature_units",
+            "match": "F",
+            "path": "request.body"
+          }
+        ]
+      }
+    ]
+  }
+}

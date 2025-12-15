@@ -1,0 +1,180 @@
+{
+  "app_info": {
+    "app_id": 1569880508,
+    "app_name": "CodeRED Mobile Alert",
+    "category": "news2",
+    "level": "bottom"
+  },
+  "observed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": false,
+    "usage_data": true,
+    "diagnostics": false,
+    "sensitive_info": false
+  },
+  "claimed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": false,
+    "device_id": false,
+    "user_id": false,
+    "contact_info": false,
+    "usage_data": false,
+    "diagnostics": false
+  },
+  "discrepancies": [
+    {
+      "category": "identifiers",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects identifiers but doesn't disclose in privacy label"
+    },
+    {
+      "category": "device_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects device id but doesn't disclose in privacy label"
+    },
+    {
+      "category": "user_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects user id but doesn't disclose in privacy label"
+    },
+    {
+      "category": "usage_data",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects usage data but doesn't disclose in privacy label"
+    }
+  ],
+  "under_reporting": [
+    {
+      "category": "identifiers",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects identifiers but doesn't disclose in privacy label"
+    },
+    {
+      "category": "device_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects device id but doesn't disclose in privacy label"
+    },
+    {
+      "category": "user_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects user id but doesn't disclose in privacy label"
+    },
+    {
+      "category": "usage_data",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects usage data but doesn't disclose in privacy label"
+    }
+  ],
+  "over_claiming": [],
+  "detection_details": {
+    "identifiers": [
+      {
+        "label": "device_info",
+        "count": 31,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "request.headers.Authorization"
+          },
+          {
+            "label": "device_info",
+            "match": "CQV7M09JTP",
+            "path": "request.body"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.x-apple-maps-os-version"
+          }
+        ]
+      },
+      {
+        "label": "UUID",
+        "count": 23,
+        "examples": [
+          {
+            "label": "UUID",
+            "match": "AD4F60EA-43FE-4E6B-A754-7369C2D9539D",
+            "path": "request.body"
+          },
+          {
+            "label": "UUID",
+            "match": "c0a4ff74-57c9-4d64-a5b3-e13b39b0a247",
+            "path": "response.headers.X-Apple-Request-UUID"
+          },
+          {
+            "label": "UUID",
+            "match": "CB9077FB-873A-46D7-B559-00B2875C723C",
+            "path": "request.body"
+          }
+        ]
+      },
+      {
+        "label": "device_branding",
+        "count": 16,
+        "examples": [
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.User-Agent"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.body"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.User-Agent"
+          }
+        ]
+      }
+    ],
+    "usage_data": [
+      {
+        "label": "major_brands",
+        "count": 6,
+        "examples": [
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "response.headers.Server"
+          },
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "response.headers.access-control-expose-headers"
+          },
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "response.headers.server"
+          }
+        ]
+      }
+    ]
+  }
+}

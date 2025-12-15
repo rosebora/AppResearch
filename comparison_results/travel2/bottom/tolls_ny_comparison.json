@@ -1,0 +1,167 @@
+{
+  "app_info": {
+    "app_id": 1503631764,
+    "app_name": "Tolls NY",
+    "category": "travel2",
+    "level": "bottom"
+  },
+  "observed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": false,
+    "usage_data": true,
+    "diagnostics": false,
+    "sensitive_info": false
+  },
+  "claimed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": false,
+    "contact_info": false,
+    "usage_data": false,
+    "diagnostics": true
+  },
+  "discrepancies": [
+    {
+      "category": "user_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects user id but doesn't disclose in privacy label"
+    },
+    {
+      "category": "usage_data",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects usage data but doesn't disclose in privacy label"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "under_reporting": [
+    {
+      "category": "user_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects user id but doesn't disclose in privacy label"
+    },
+    {
+      "category": "usage_data",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects usage data but doesn't disclose in privacy label"
+    }
+  ],
+  "over_claiming": [
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "detection_details": {
+    "identifiers": [
+      {
+        "label": "device_info",
+        "count": 25,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.body"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.body"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.body"
+          }
+        ]
+      },
+      {
+        "label": "UUID",
+        "count": 34,
+        "examples": [
+          {
+            "label": "UUID",
+            "match": "C721DC45-3730-4CB9-B398-02B5BED0FEFC",
+            "path": "request.body"
+          },
+          {
+            "label": "UUID",
+            "match": "C721DC45-3730-4CB9-B398-02B5BED0FEFC",
+            "path": "request.body"
+          },
+          {
+            "label": "UUID",
+            "match": "C721DC45-3730-4CB9-B398-02B5BED0FEFC",
+            "path": "request.body"
+          }
+        ]
+      },
+      {
+        "label": "device_branding",
+        "count": 38,
+        "examples": [
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.body"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.body"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.body"
+          }
+        ]
+      }
+    ],
+    "usage_data": [
+      {
+        "label": "major_brands",
+        "count": 31,
+        "examples": [
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "request.body"
+          },
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "response.headers.content-security-policy-report-only"
+          },
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "response.headers.report-to"
+          }
+        ]
+      }
+    ]
+  }
+}

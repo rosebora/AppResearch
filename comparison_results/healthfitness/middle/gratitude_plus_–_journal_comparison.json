@@ -1,0 +1,197 @@
+{
+  "app_info": {
+    "app_id": 1447851477,
+    "app_name": "Gratitude Plus – Journal",
+    "category": "healthfitness",
+    "level": "middle"
+  },
+  "observed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": true,
+    "diagnostics": false,
+    "sensitive_info": true
+  },
+  "claimed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": true,
+    "diagnostics": true
+  },
+  "discrepancies": [
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    },
+    {
+      "category": "sensitive_info",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects sensitive info but doesn't disclose in privacy label"
+    }
+  ],
+  "under_reporting": [
+    {
+      "category": "sensitive_info",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects sensitive info but doesn't disclose in privacy label"
+    },
+    {
+      "category": "sensitive_info",
+      "observed": true,
+      "claimed": false,
+      "severity": "CRITICAL",
+      "description": "Password transmitted in network traffic - security risk!"
+    }
+  ],
+  "over_claiming": [
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "detection_details": {
+    "identifiers": [
+      {
+        "label": "UUID",
+        "count": 193,
+        "examples": [
+          {
+            "label": "UUID",
+            "match": "E7F6BD5B-EBEC-4954-8C12-8F953E570211",
+            "path": "request.headers.x-vendor-id"
+          },
+          {
+            "label": "UUID",
+            "match": "05FEC7C2-DC2B-4614-9BA6-3D24408DFBE1",
+            "path": "request.headers.x-alias-id"
+          },
+          {
+            "label": "UUID",
+            "match": "3EFCB034-1308-4AD7-86BF-0047EEA29446",
+            "path": "request.headers.x-request-id"
+          }
+        ]
+      },
+      {
+        "label": "device_branding",
+        "count": 123,
+        "examples": [
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.x-platform"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.x-platform"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.body"
+          }
+        ]
+      },
+      {
+        "label": "device_info",
+        "count": 169,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.x-os-version"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.x-os-version"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.body"
+          }
+        ]
+      }
+    ],
+    "contact_info": [
+      {
+        "label": "email",
+        "count": 41,
+        "examples": [
+          {
+            "label": "email",
+            "match": "cwrutesting123@gmail.com",
+            "path": "request.body"
+          },
+          {
+            "label": "email",
+            "match": "cwrutesting123@gmail.com",
+            "path": "request.body"
+          },
+          {
+            "label": "email",
+            "match": "cwrutesting123@gmail.com",
+            "path": "request.body"
+          }
+        ]
+      }
+    ],
+    "usage_data": [
+      {
+        "label": "major_brands",
+        "count": 241,
+        "examples": [
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "response.headers.x-true-cache-key"
+          },
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "response.headers.vary"
+          },
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "request.body"
+          }
+        ]
+      }
+    ],
+    "sensitive_info": [
+      {
+        "label": "password",
+        "count": 1,
+        "examples": [
+          {
+            "label": "password",
+            "match": "***REDACTED***",
+            "path": "request.body",
+            "severity": "CRITICAL"
+          }
+        ]
+      }
+    ]
+  }
+}

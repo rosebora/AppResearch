@@ -1,0 +1,166 @@
+{
+  "app_info": {
+    "app_id": 293622097,
+    "app_name": "Google Earth",
+    "category": "travel2",
+    "level": "top"
+  },
+  "observed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": false,
+    "usage_data": true,
+    "diagnostics": false,
+    "sensitive_info": false
+  },
+  "claimed": {
+    "location_precise": false,
+    "location_coarse": true,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": true,
+    "diagnostics": true
+  },
+  "discrepancies": [
+    {
+      "category": "location_coarse",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location coarse but not detected in network traffic"
+    },
+    {
+      "category": "contact_info",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims contact info but not detected in network traffic"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "under_reporting": [],
+  "over_claiming": [
+    {
+      "category": "location_coarse",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location coarse but not detected in network traffic"
+    },
+    {
+      "category": "contact_info",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims contact info but not detected in network traffic"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "detection_details": {
+    "identifiers": [
+      {
+        "label": "device_branding",
+        "count": 1097,
+        "examples": [
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.user-agent"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.user-agent"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.user-agent"
+          }
+        ]
+      },
+      {
+        "label": "device_info",
+        "count": 129,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.body"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.body"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.body"
+          }
+        ]
+      },
+      {
+        "label": "UUID",
+        "count": 5,
+        "examples": [
+          {
+            "label": "UUID",
+            "match": "831F70CD-86AE-478F-B98F-A300162DA0A9",
+            "path": "request.body"
+          },
+          {
+            "label": "UUID",
+            "match": "831F70CD-86AE-478F-B98F-A300162DA0A9",
+            "path": "request.body"
+          },
+          {
+            "label": "UUID",
+            "match": "831F70CD-86AE-478F-B98F-A300162DA0A9",
+            "path": "request.body"
+          }
+        ]
+      }
+    ],
+    "usage_data": [
+      {
+        "label": "major_brands",
+        "count": 1848,
+        "examples": [
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "request.url"
+          },
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "request.headers.accept"
+          },
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "response.headers.content-security-policy"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,196 @@
+{
+  "app_info": {
+    "app_id": 405075943,
+    "app_name": "AllTrails: Hike",
+    "category": "healthfitness",
+    "level": "top"
+  },
+  "observed": {
+    "location_precise": true,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": true,
+    "diagnostics": false,
+    "sensitive_info": false
+  },
+  "claimed": {
+    "location_precise": true,
+    "location_coarse": true,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": true,
+    "diagnostics": true
+  },
+  "discrepancies": [
+    {
+      "category": "location_coarse",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location coarse but not detected in network traffic"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "under_reporting": [],
+  "over_claiming": [
+    {
+      "category": "location_coarse",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location coarse but not detected in network traffic"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "detection_details": {
+    "location": [
+      {
+        "label": "location",
+        "count": 3,
+        "examples": [
+          {
+            "label": "location",
+            "precision": "precise",
+            "match": "41.50353, -81.63809",
+            "path": "request.body"
+          },
+          {
+            "label": "location",
+            "precision": "precise",
+            "match": "41.50359, -81.63802",
+            "path": "request.body"
+          },
+          {
+            "label": "location",
+            "precision": "precise",
+            "match": "41.4181349,-81.6174",
+            "path": "request.body"
+          }
+        ]
+      }
+    ],
+    "identifiers": [
+      {
+        "label": "UUID",
+        "count": 395,
+        "examples": [
+          {
+            "label": "UUID",
+            "match": "30c7d8a0-8a35-44c2-81c8-d58443200e3b",
+            "path": "request.url"
+          },
+          {
+            "label": "UUID",
+            "match": "30c7d8a0-8a35-44c2-81c8-d58443200e3b",
+            "path": "request.headers.x-ul-visitor-id"
+          },
+          {
+            "label": "UUID",
+            "match": "C4B07A6A-9F4B-4D59-93FC-C684806E96CF",
+            "path": "request.body"
+          }
+        ]
+      },
+      {
+        "label": "device_info",
+        "count": 693,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.x-ul-os-version"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.x-ul-mobile-user-agent"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.x-ul-os-version"
+          }
+        ]
+      },
+      {
+        "label": "device_branding",
+        "count": 526,
+        "examples": [
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.x-ul-mobile-user-agent"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.x-ul-mobile-user-agent"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.x-ul-mobile-user-agent"
+          }
+        ]
+      }
+    ],
+    "contact_info": [
+      {
+        "label": "email",
+        "count": 2,
+        "examples": [
+          {
+            "label": "email",
+            "match": "cwrutesting123@gmail.com",
+            "path": "request.body"
+          },
+          {
+            "label": "email",
+            "match": "cwrutesting123@gmail.com",
+            "path": "request.body"
+          }
+        ]
+      }
+    ],
+    "usage_data": [
+      {
+        "label": "major_brands",
+        "count": 290,
+        "examples": [
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "request.headers.User-Agent"
+          },
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "request.headers.User-Agent"
+          },
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "request.headers.User-Agent"
+          }
+        ]
+      }
+    ]
+  }
+}

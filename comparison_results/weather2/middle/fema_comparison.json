@@ -1,0 +1,187 @@
+{
+  "app_info": {
+    "app_id": 474807486,
+    "app_name": "FEMA",
+    "category": "weather2",
+    "level": "middle"
+  },
+  "observed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": false,
+    "usage_data": true,
+    "diagnostics": false,
+    "sensitive_info": false
+  },
+  "claimed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": false,
+    "device_id": false,
+    "user_id": false,
+    "contact_info": false,
+    "usage_data": true,
+    "diagnostics": true
+  },
+  "discrepancies": [
+    {
+      "category": "identifiers",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects identifiers but doesn't disclose in privacy label"
+    },
+    {
+      "category": "device_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects device id but doesn't disclose in privacy label"
+    },
+    {
+      "category": "user_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects user id but doesn't disclose in privacy label"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "under_reporting": [
+    {
+      "category": "identifiers",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects identifiers but doesn't disclose in privacy label"
+    },
+    {
+      "category": "device_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects device id but doesn't disclose in privacy label"
+    },
+    {
+      "category": "user_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects user id but doesn't disclose in privacy label"
+    }
+  ],
+  "over_claiming": [
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "detection_details": {
+    "identifiers": [
+      {
+        "label": "device_info",
+        "count": 11,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.User-Agent"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.body"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.body"
+          }
+        ]
+      },
+      {
+        "label": "device_branding",
+        "count": 1,
+        "examples": [
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.User-Agent"
+          }
+        ]
+      },
+      {
+        "label": "UUID",
+        "count": 34,
+        "examples": [
+          {
+            "label": "UUID",
+            "match": "5987BB02-7B0D-458F-B1FE-2550ECBD3400",
+            "path": "request.headers.X-Request-ID"
+          },
+          {
+            "label": "UUID",
+            "match": "5987BB02-7B0D-458F-B1FE-2550ECBD3400",
+            "path": "response.headers.X-REQUEST-ID"
+          },
+          {
+            "label": "UUID",
+            "match": "67ddf395-0621-319f-a775-a8c0e9355f82",
+            "path": "response.headers.X-Apple-Origin"
+          }
+        ]
+      }
+    ],
+    "usage_data": [
+      {
+        "label": "major_brands",
+        "count": 41,
+        "examples": [
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "response.headers.Server"
+          },
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "request.body"
+          },
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "response.headers.content-security-policy-report-only"
+          }
+        ]
+      },
+      {
+        "label": "temperature_units",
+        "count": 2,
+        "examples": [
+          {
+            "label": "temperature_units",
+            "match": "f",
+            "path": "response.headers.Content-Disposition"
+          },
+          {
+            "label": "temperature_units",
+            "match": "C",
+            "path": "request.body"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "app_info": {
+    "app_id": 6479348235,
+    "app_name": "Bible For Women.",
+    "category": "books",
+    "level": "top"
+  },
+  "observed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": true,
+    "diagnostics": false,
+    "sensitive_info": false
+  },
+  "claimed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": true,
+    "diagnostics": true
+  },
+  "discrepancies": [
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "under_reporting": [],
+  "over_claiming": [
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "detection_details": {
+    "identifiers": [
+      {
+        "label": "device_info",
+        "count": 212,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.referer"
+          },
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "request.headers.cookie"
+          },
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "request.body"
+          }
+        ]
+      },
+      {
+        "label": "device_branding",
+        "count": 123,
+        "examples": [
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.referer"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.body"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.referer"
+          }
+        ]
+      },
+      {
+        "label": "UUID",
+        "count": 35,
+        "examples": [
+          {
+            "label": "UUID",
+            "match": "C8A24104-AEA9-4576-A1CC-D0A0B563D1A9",
+            "path": "request.body"
+          },
+          {
+            "label": "UUID",
+            "match": "C8A24104-AEA9-4576-A1CC-D0A0B563D1A9",
+            "path": "request.body"
+          },
+          {
+            "label": "UUID",
+            "match": "C240CC8B-237A-48AA-A693-68254CC1B358",
+            "path": "request.body"
+          }
+        ]
+      }
+    ],
+    "contact_info": [
+      {
+        "label": "name",
+        "count": 2,
+        "examples": [
+          {
+            "label": "name",
+            "match": "Jane Smith",
+            "path": "request.body"
+          },
+          {
+            "label": "name",
+            "match": "Jane Smith",
+            "path": "request.body"
+          }
+        ]
+      },
+      {
+        "label": "email",
+        "count": 1,
+        "examples": [
+          {
+            "label": "email",
+            "match": "cwrutesting123@gmail.com",
+            "path": "request.body"
+          }
+        ]
+      }
+    ],
+    "usage_data": [
+      {
+        "label": "major_brands",
+        "count": 463,
+        "examples": [
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "request.url"
+          },
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "request.headers.origin"
+          },
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "request.headers.user-agent"
+          }
+        ]
+      }
+    ]
+  }
+}

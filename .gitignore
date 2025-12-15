@@ -6,3 +6,23 @@ CLAUDE.md
 tracker-radar/
 trial/
 data_collection/
+
+# Python artifacts
+*.py[cod]
+*$py.class
+*.so
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Large files
+*.dump
+*.pcap
+*.har
+
+# Temporary files
+*.tmp
+*.log

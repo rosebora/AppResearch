@@ -1,0 +1,181 @@
+{
+  "app_info": {
+    "app_id": 1076402606,
+    "app_name": "Libby",
+    "category": "books",
+    "level": "top"
+  },
+  "observed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": false,
+    "usage_data": true,
+    "diagnostics": false,
+    "sensitive_info": false
+  },
+  "claimed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": false,
+    "device_id": false,
+    "user_id": false,
+    "contact_info": false,
+    "usage_data": true,
+    "diagnostics": true
+  },
+  "discrepancies": [
+    {
+      "category": "identifiers",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects identifiers but doesn't disclose in privacy label"
+    },
+    {
+      "category": "device_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects device id but doesn't disclose in privacy label"
+    },
+    {
+      "category": "user_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects user id but doesn't disclose in privacy label"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "under_reporting": [
+    {
+      "category": "identifiers",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects identifiers but doesn't disclose in privacy label"
+    },
+    {
+      "category": "device_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects device id but doesn't disclose in privacy label"
+    },
+    {
+      "category": "user_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects user id but doesn't disclose in privacy label"
+    }
+  ],
+  "over_claiming": [
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "detection_details": {
+    "identifiers": [
+      {
+        "label": "device_info",
+        "count": 6,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.body"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.body"
+          },
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "response.headers.etag"
+          }
+        ]
+      },
+      {
+        "label": "device_branding",
+        "count": 98,
+        "examples": [
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.body"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.body"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.User-Agent"
+          }
+        ]
+      },
+      {
+        "label": "UUID",
+        "count": 36,
+        "examples": [
+          {
+            "label": "UUID",
+            "match": "3913106c-2739-4e32-8c7c-d4c4f13d877a",
+            "path": "request.body"
+          },
+          {
+            "label": "UUID",
+            "match": "c42aed91-4722-4662-97b0-ae5cc4fb302e",
+            "path": "response.headers.x-amzn-requestid"
+          },
+          {
+            "label": "UUID",
+            "match": "58532bf0-c130-4dfe-8c66-d1370a0e9d8d",
+            "path": "request.body"
+          }
+        ]
+      }
+    ],
+    "usage_data": [
+      {
+        "label": "major_brands",
+        "count": 87,
+        "examples": [
+          {
+            "label": "major_brands",
+            "match": "amazon",
+            "path": "request.body"
+          },
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "request.headers.User-Agent"
+          },
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "request.headers.user-agent"
+          }
+        ]
+      }
+    ]
+  }
+}

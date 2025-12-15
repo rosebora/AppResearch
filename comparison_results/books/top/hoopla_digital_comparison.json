@@ -1,0 +1,152 @@
+{
+  "app_info": {
+    "app_id": 580643740,
+    "app_name": "Hoopla Digital",
+    "category": "books",
+    "level": "top"
+  },
+  "observed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": false,
+    "usage_data": true,
+    "diagnostics": false,
+    "sensitive_info": false
+  },
+  "claimed": {
+    "location_precise": false,
+    "location_coarse": true,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": true,
+    "diagnostics": false
+  },
+  "discrepancies": [
+    {
+      "category": "location_coarse",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location coarse but not detected in network traffic"
+    },
+    {
+      "category": "contact_info",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims contact info but not detected in network traffic"
+    }
+  ],
+  "under_reporting": [],
+  "over_claiming": [
+    {
+      "category": "location_coarse",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location coarse but not detected in network traffic"
+    },
+    {
+      "category": "contact_info",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims contact info but not detected in network traffic"
+    }
+  ],
+  "detection_details": {
+    "identifiers": [
+      {
+        "label": "UUID",
+        "count": 166,
+        "examples": [
+          {
+            "label": "UUID",
+            "match": "717b2d58-c5ab-4680-9e61-0d48d81dc8cb",
+            "path": "request.headers.authorization"
+          },
+          {
+            "label": "UUID",
+            "match": "EBC00480-BF8E-4496-AACC-E348F7838F2C",
+            "path": "request.headers.x-launchdarkly-payload-id"
+          },
+          {
+            "label": "UUID",
+            "match": "26CE3114-2441-4620-9568-BAD3B10793A2",
+            "path": "request.body"
+          }
+        ]
+      },
+      {
+        "label": "device_branding",
+        "count": 100,
+        "examples": [
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.user-agent"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.body"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.body"
+          }
+        ]
+      },
+      {
+        "label": "device_info",
+        "count": 182,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.body"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.body"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.User-Agent"
+          }
+        ]
+      }
+    ],
+    "usage_data": [
+      {
+        "label": "major_brands",
+        "count": 105,
+        "examples": [
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "request.body"
+          },
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "request.body"
+          },
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "response.headers.via"
+          }
+        ]
+      }
+    ]
+  }
+}

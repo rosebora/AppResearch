@@ -1,0 +1,197 @@
+{
+  "app_info": {
+    "app_id": 1581650857,
+    "app_name": "Substack",
+    "category": "news2",
+    "level": "top"
+  },
+  "observed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": true,
+    "diagnostics": false,
+    "sensitive_info": false
+  },
+  "claimed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": false,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": true,
+    "diagnostics": true
+  },
+  "discrepancies": [
+    {
+      "category": "device_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects device id but doesn't disclose in privacy label"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "under_reporting": [
+    {
+      "category": "device_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects device id but doesn't disclose in privacy label"
+    }
+  ],
+  "over_claiming": [
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "detection_details": {
+    "identifiers": [
+      {
+        "label": "UUID",
+        "count": 1052,
+        "examples": [
+          {
+            "label": "UUID",
+            "match": "5aa54c51-6329-44f6-ad5c-e192d9060d2a",
+            "path": "request.url"
+          },
+          {
+            "label": "UUID",
+            "match": "05f6792c-6a15-4923-931f-6c87a3cd6da3",
+            "path": "response.headers.x-request-id"
+          },
+          {
+            "label": "UUID",
+            "match": "5aa54c51-6329-44f6-ad5c-e192d9060d2a",
+            "path": "request.body"
+          }
+        ]
+      },
+      {
+        "label": "device_info",
+        "count": 192,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.body"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.user-agent"
+          },
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "response.headers.x-amz-cf-id"
+          }
+        ]
+      },
+      {
+        "label": "device_branding",
+        "count": 95,
+        "examples": [
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.user-agent"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.user-agent"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.user-agent"
+          }
+        ]
+      }
+    ],
+    "contact_info": [
+      {
+        "label": "email",
+        "count": 3,
+        "examples": [
+          {
+            "label": "email",
+            "match": "cwrutesting123@gmail.com",
+            "path": "request.body"
+          },
+          {
+            "label": "email",
+            "match": "cwrutesting123@gmail.com",
+            "path": "request.body"
+          },
+          {
+            "label": "email",
+            "match": "cwrutesting123@gmail.com",
+            "path": "request.body"
+          }
+        ]
+      },
+      {
+        "label": "name",
+        "count": 8,
+        "examples": [
+          {
+            "label": "name",
+            "match": "Rose",
+            "path": "request.url"
+          },
+          {
+            "label": "name",
+            "match": "Jane",
+            "path": "request.url"
+          },
+          {
+            "label": "name",
+            "match": "Jane",
+            "path": "request.url"
+          }
+        ]
+      }
+    ],
+    "usage_data": [
+      {
+        "label": "major_brands",
+        "count": 318,
+        "examples": [
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "response.headers.via"
+          },
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "response.headers.via"
+          },
+          {
+            "label": "major_brands",
+            "match": "amazon",
+            "path": "request.url"
+          }
+        ]
+      }
+    ]
+  }
+}

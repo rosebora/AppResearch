@@ -1,0 +1,180 @@
+{
+  "app_info": {
+    "app_id": 401626263,
+    "app_name": "Airbnb",
+    "category": "travel2",
+    "level": "top"
+  },
+  "observed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": false,
+    "usage_data": true,
+    "diagnostics": false,
+    "sensitive_info": false
+  },
+  "claimed": {
+    "location_precise": true,
+    "location_coarse": true,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": true,
+    "diagnostics": true
+  },
+  "discrepancies": [
+    {
+      "category": "location_precise",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location precise but not detected in network traffic"
+    },
+    {
+      "category": "location_coarse",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location coarse but not detected in network traffic"
+    },
+    {
+      "category": "contact_info",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims contact info but not detected in network traffic"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "under_reporting": [],
+  "over_claiming": [
+    {
+      "category": "location_precise",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location precise but not detected in network traffic"
+    },
+    {
+      "category": "location_coarse",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location coarse but not detected in network traffic"
+    },
+    {
+      "category": "contact_info",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims contact info but not detected in network traffic"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "detection_details": {
+    "identifiers": [
+      {
+        "label": "device_info",
+        "count": 349,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "request.headers.cookie"
+          },
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "response.headers.server"
+          },
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "request.headers.cookie"
+          }
+        ]
+      },
+      {
+        "label": "UUID",
+        "count": 417,
+        "examples": [
+          {
+            "label": "UUID",
+            "match": "894816A3-7539-4D47-882B-09BA56AE42EF",
+            "path": "request.url"
+          },
+          {
+            "label": "UUID",
+            "match": "9B6978AF-77AD-49F4-9305-B2A1E0BA9857",
+            "path": "request.headers.x-client-request-id"
+          },
+          {
+            "label": "UUID",
+            "match": "00BDE84A-56B5-4F33-AD3E-1FF21C91F210",
+            "path": "request.headers.x-airbnb-network-log-link"
+          }
+        ]
+      },
+      {
+        "label": "device_branding",
+        "count": 22,
+        "examples": [
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.User-Agent"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.osPlatform"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.User-Agent"
+          }
+        ]
+      }
+    ],
+    "usage_data": [
+      {
+        "label": "major_brands",
+        "count": 333,
+        "examples": [
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "request.url"
+          },
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "request.headers.origin"
+          },
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "request.headers.user-agent"
+          }
+        ]
+      }
+    ]
+  }
+}

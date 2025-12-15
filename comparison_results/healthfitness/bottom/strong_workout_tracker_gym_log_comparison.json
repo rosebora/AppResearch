@@ -1,0 +1,217 @@
+{
+  "app_info": {
+    "app_id": 464254577,
+    "app_name": "Strong Workout Tracker Gym Log",
+    "category": "healthfitness",
+    "level": "bottom"
+  },
+  "observed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": true,
+    "diagnostics": false,
+    "sensitive_info": true
+  },
+  "claimed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": false,
+    "diagnostics": true
+  },
+  "discrepancies": [
+    {
+      "category": "usage_data",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects usage data but doesn't disclose in privacy label"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    },
+    {
+      "category": "sensitive_info",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects sensitive info but doesn't disclose in privacy label"
+    }
+  ],
+  "under_reporting": [
+    {
+      "category": "usage_data",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects usage data but doesn't disclose in privacy label"
+    },
+    {
+      "category": "sensitive_info",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects sensitive info but doesn't disclose in privacy label"
+    },
+    {
+      "category": "sensitive_info",
+      "observed": true,
+      "claimed": false,
+      "severity": "CRITICAL",
+      "description": "Password transmitted in network traffic - security risk!"
+    }
+  ],
+  "over_claiming": [
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "detection_details": {
+    "identifiers": [
+      {
+        "label": "device_info",
+        "count": 5,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.body"
+          },
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "response.headers.x-amz-id-2"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.user-agent"
+          }
+        ]
+      },
+      {
+        "label": "device_branding",
+        "count": 13,
+        "examples": [
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.body"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.user-agent"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.user-agent"
+          }
+        ]
+      },
+      {
+        "label": "UUID",
+        "count": 22,
+        "examples": [
+          {
+            "label": "UUID",
+            "match": "d233872d-9b2d-40db-8669-f038615c17af",
+            "path": "request.body"
+          },
+          {
+            "label": "UUID",
+            "match": "8f507a0c-803c-4518-ab5e-3b4d6cbcc250",
+            "path": "response.headers.request-context"
+          },
+          {
+            "label": "UUID",
+            "match": "8f507a0c-803c-4518-ab5e-3b4d6cbcc250",
+            "path": "response.headers.request-context"
+          }
+        ]
+      }
+    ],
+    "contact_info": [
+      {
+        "label": "email",
+        "count": 3,
+        "examples": [
+          {
+            "label": "email",
+            "match": "cwrutesting123@gmail.com",
+            "path": "request.body"
+          },
+          {
+            "label": "email",
+            "match": "cwrutesting123@gmail.com",
+            "path": "request.body"
+          },
+          {
+            "label": "email",
+            "match": "cwrutesting123@gmail.com",
+            "path": "request.body"
+          }
+        ]
+      }
+    ],
+    "usage_data": [
+      {
+        "label": "major_brands",
+        "count": 31,
+        "examples": [
+          {
+            "label": "major_brands",
+            "match": "amazon",
+            "path": "request.url"
+          },
+          {
+            "label": "major_brands",
+            "match": "amazon",
+            "path": "request.headers.Host"
+          },
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "response.headers.server"
+          }
+        ]
+      }
+    ],
+    "sensitive_info": [
+      {
+        "label": "password",
+        "count": 2,
+        "examples": [
+          {
+            "label": "password",
+            "match": "***REDACTED***",
+            "path": "request.body",
+            "severity": "CRITICAL"
+          },
+          {
+            "label": "password",
+            "match": "***REDACTED***",
+            "path": "request.body",
+            "severity": "CRITICAL"
+          }
+        ]
+      }
+    ]
+  }
+}

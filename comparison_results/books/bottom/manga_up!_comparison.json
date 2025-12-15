@@ -1,0 +1,166 @@
+{
+  "app_info": {
+    "app_id": 1623721894,
+    "app_name": "Manga UP!",
+    "category": "books",
+    "level": "bottom"
+  },
+  "observed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": false,
+    "usage_data": true,
+    "diagnostics": false,
+    "sensitive_info": false
+  },
+  "claimed": {
+    "location_precise": true,
+    "location_coarse": true,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": false,
+    "usage_data": true,
+    "diagnostics": true
+  },
+  "discrepancies": [
+    {
+      "category": "location_precise",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location precise but not detected in network traffic"
+    },
+    {
+      "category": "location_coarse",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location coarse but not detected in network traffic"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "under_reporting": [],
+  "over_claiming": [
+    {
+      "category": "location_precise",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location precise but not detected in network traffic"
+    },
+    {
+      "category": "location_coarse",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location coarse but not detected in network traffic"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "detection_details": {
+    "identifiers": [
+      {
+        "label": "device_info",
+        "count": 84,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "request.url"
+          },
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "request.url"
+          },
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "request.url"
+          }
+        ]
+      },
+      {
+        "label": "UUID",
+        "count": 9,
+        "examples": [
+          {
+            "label": "UUID",
+            "match": "f64b075e-4291-4bb2-920b-41ab854f4050",
+            "path": "response.headers.x-request-id"
+          },
+          {
+            "label": "UUID",
+            "match": "698A9A97-55B9-487F-8D74-0290F908AC98",
+            "path": "request.headers.x-crashlytics-installation-id"
+          },
+          {
+            "label": "UUID",
+            "match": "D91166DB-FCA5-4A63-8940-08A98A041B84",
+            "path": "request.body"
+          }
+        ]
+      },
+      {
+        "label": "device_branding",
+        "count": 22,
+        "examples": [
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.user-agent"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.user-agent"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.user-agent"
+          }
+        ]
+      }
+    ],
+    "usage_data": [
+      {
+        "label": "major_brands",
+        "count": 202,
+        "examples": [
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "request.headers.origin"
+          },
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "request.headers.user-agent"
+          },
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "request.headers.referer"
+          }
+        ]
+      }
+    ]
+  }
+}

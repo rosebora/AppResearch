@@ -1,0 +1,175 @@
+{
+  "app_info": {
+    "app_id": 1039889567,
+    "app_name": "Citizen: Protect The World",
+    "category": "news2",
+    "level": "top"
+  },
+  "observed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": true,
+    "diagnostics": false,
+    "sensitive_info": false
+  },
+  "claimed": {
+    "location_precise": true,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": true,
+    "diagnostics": true
+  },
+  "discrepancies": [
+    {
+      "category": "location_precise",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location precise but not detected in network traffic"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "under_reporting": [],
+  "over_claiming": [
+    {
+      "category": "location_precise",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location precise but not detected in network traffic"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "detection_details": {
+    "identifiers": [
+      {
+        "label": "UUID",
+        "count": 198,
+        "examples": [
+          {
+            "label": "UUID",
+            "match": "D4EDDC46-5407-4193-A0BA-A0F5B4509922",
+            "path": "request.headers.x-vendor-id"
+          },
+          {
+            "label": "UUID",
+            "match": "54361791-424B-40EA-9BE3-1855784ED11D",
+            "path": "request.headers.x-alias-id"
+          },
+          {
+            "label": "UUID",
+            "match": "9331BF2B-4FF2-426E-9914-D77F0D6F7E4F",
+            "path": "request.headers.x-request-id"
+          }
+        ]
+      },
+      {
+        "label": "device_branding",
+        "count": 416,
+        "examples": [
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.x-platform"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.x-platform"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.body"
+          }
+        ]
+      },
+      {
+        "label": "device_info",
+        "count": 326,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.x-os-version"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.x-os-version"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.body"
+          }
+        ]
+      }
+    ],
+    "contact_info": [
+      {
+        "label": "phone_number",
+        "count": 11,
+        "examples": [
+          {
+            "label": "phone_number",
+            "match": "3124012031",
+            "path": "request.body"
+          },
+          {
+            "label": "phone_number",
+            "match": "3124012031",
+            "path": "request.body"
+          },
+          {
+            "label": "phone_number",
+            "match": "3124012031",
+            "path": "request.body"
+          }
+        ]
+      }
+    ],
+    "usage_data": [
+      {
+        "label": "major_brands",
+        "count": 372,
+        "examples": [
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "response.headers.Server"
+          },
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "response.headers.access-control-expose-headers"
+          },
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "request.url"
+          }
+        ]
+      }
+    ]
+  }
+}

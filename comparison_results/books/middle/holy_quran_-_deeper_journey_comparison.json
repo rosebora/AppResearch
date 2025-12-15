@@ -1,0 +1,167 @@
+{
+  "app_info": {
+    "app_id": 6743958037,
+    "app_name": "Holy Quran - Deeper Journey",
+    "category": "books",
+    "level": "middle"
+  },
+  "observed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": false,
+    "usage_data": true,
+    "diagnostics": false,
+    "sensitive_info": false
+  },
+  "claimed": {
+    "location_precise": false,
+    "location_coarse": true,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": false,
+    "contact_info": false,
+    "usage_data": true,
+    "diagnostics": true
+  },
+  "discrepancies": [
+    {
+      "category": "location_coarse",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location coarse but not detected in network traffic"
+    },
+    {
+      "category": "user_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects user id but doesn't disclose in privacy label"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "under_reporting": [
+    {
+      "category": "user_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects user id but doesn't disclose in privacy label"
+    }
+  ],
+  "over_claiming": [
+    {
+      "category": "location_coarse",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location coarse but not detected in network traffic"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "detection_details": {
+    "identifiers": [
+      {
+        "label": "device_info",
+        "count": 379,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.user-agent"
+          },
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "request.body"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.user-agent"
+          }
+        ]
+      },
+      {
+        "label": "device_branding",
+        "count": 40,
+        "examples": [
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.user-agent"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.body"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.user-agent"
+          }
+        ]
+      },
+      {
+        "label": "UUID",
+        "count": 388,
+        "examples": [
+          {
+            "label": "UUID",
+            "match": "9fd18f4a-b930-d9a2-f825-ddf79c351b07",
+            "path": "response.headers.x-apple-request-uuid"
+          },
+          {
+            "label": "UUID",
+            "match": "9fd18f4a-b930-d9a2-f825-ddf79c351b07",
+            "path": "response.headers.x-apple-request-uuid"
+          },
+          {
+            "label": "UUID",
+            "match": "9fd18f4a-b930-d9a2-f825-ddf79c351b07",
+            "path": "response.headers.x-apple-request-uuid"
+          }
+        ]
+      }
+    ],
+    "usage_data": [
+      {
+        "label": "major_brands",
+        "count": 1151,
+        "examples": [
+          {
+            "label": "major_brands",
+            "match": "facebook",
+            "path": "request.url"
+          },
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "request.headers.user-agent"
+          },
+          {
+            "label": "major_brands",
+            "match": "facebook",
+            "path": "response.headers.reporting-endpoints"
+          }
+        ]
+      }
+    ]
+  }
+}

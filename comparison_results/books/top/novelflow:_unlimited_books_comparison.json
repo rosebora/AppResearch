@@ -1,0 +1,246 @@
+{
+  "app_info": {
+    "app_id": 1627205148,
+    "app_name": "NovelFlow: Unlimited Books",
+    "category": "books",
+    "level": "top"
+  },
+  "observed": {
+    "location_precise": false,
+    "location_coarse": true,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": true,
+    "diagnostics": false,
+    "sensitive_info": true
+  },
+  "claimed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": true,
+    "diagnostics": true
+  },
+  "discrepancies": [
+    {
+      "category": "location_coarse",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects location coarse but doesn't disclose in privacy label"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    },
+    {
+      "category": "sensitive_info",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects sensitive info but doesn't disclose in privacy label"
+    }
+  ],
+  "under_reporting": [
+    {
+      "category": "location_coarse",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects location coarse but doesn't disclose in privacy label"
+    },
+    {
+      "category": "sensitive_info",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects sensitive info but doesn't disclose in privacy label"
+    },
+    {
+      "category": "sensitive_info",
+      "observed": true,
+      "claimed": false,
+      "severity": "CRITICAL",
+      "description": "Password transmitted in network traffic - security risk!"
+    }
+  ],
+  "over_claiming": [
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "detection_details": {
+    "location": [
+      {
+        "label": "location",
+        "count": 1,
+        "examples": [
+          {
+            "label": "location",
+            "precision": "coarse",
+            "match": "44013",
+            "path": "request.body"
+          }
+        ]
+      }
+    ],
+    "identifiers": [
+      {
+        "label": "device_info",
+        "count": 527,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.referer"
+          },
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "request.headers.cookie"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.body"
+          }
+        ]
+      },
+      {
+        "label": "device_branding",
+        "count": 448,
+        "examples": [
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.referer"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.body"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.user-agent"
+          }
+        ]
+      },
+      {
+        "label": "UUID",
+        "count": 676,
+        "examples": [
+          {
+            "label": "UUID",
+            "match": "38131723-5579-4CD3-9293-2B6D38FC087B",
+            "path": "request.headers.x-idfa"
+          },
+          {
+            "label": "UUID",
+            "match": "70385667-BF75-4DDF-9276-45DFBB3D62E1",
+            "path": "request.headers.x-idfv"
+          },
+          {
+            "label": "UUID",
+            "match": "38131723-5579-4CD3-9293-2B6D38FC087B",
+            "path": "request.headers.x-deviceid"
+          }
+        ]
+      }
+    ],
+    "contact_info": [
+      {
+        "label": "email",
+        "count": 6,
+        "examples": [
+          {
+            "label": "email",
+            "match": "cwrutesting123@gmail.com",
+            "path": "response.headers.google-accounts-signin"
+          },
+          {
+            "label": "email",
+            "match": "cwrutesting123@gmail.com",
+            "path": "request.body"
+          },
+          {
+            "label": "email",
+            "match": "cwrutesting123@gmail.com",
+            "path": "request.body"
+          }
+        ]
+      },
+      {
+        "label": "name",
+        "count": 5,
+        "examples": [
+          {
+            "label": "name",
+            "match": "Jane Smith",
+            "path": "request.body"
+          },
+          {
+            "label": "name",
+            "match": "Jane Smith",
+            "path": "request.body"
+          },
+          {
+            "label": "name",
+            "match": "Jane Smith",
+            "path": "request.body"
+          }
+        ]
+      }
+    ],
+    "usage_data": [
+      {
+        "label": "major_brands",
+        "count": 815,
+        "examples": [
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "request.url"
+          },
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "request.headers.origin"
+          },
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "request.headers.user-agent"
+          }
+        ]
+      }
+    ],
+    "sensitive_info": [
+      {
+        "label": "password",
+        "count": 1,
+        "examples": [
+          {
+            "label": "password",
+            "match": "***REDACTED***",
+            "path": "request.body",
+            "severity": "CRITICAL"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,135 @@
+{
+  "app_info": {
+    "app_id": 6746586837,
+    "app_name": "Lock In - Reset Your Life",
+    "category": "healthfitness",
+    "level": "middle"
+  },
+  "observed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": true,
+    "diagnostics": false,
+    "sensitive_info": false
+  },
+  "claimed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": true,
+    "diagnostics": false
+  },
+  "discrepancies": [],
+  "under_reporting": [],
+  "over_claiming": [],
+  "detection_details": {
+    "identifiers": [
+      {
+        "label": "UUID",
+        "count": 164,
+        "examples": [
+          {
+            "label": "UUID",
+            "match": "BE0967AE-F81C-4F71-AF90-AA0D5984DA91",
+            "path": "request.headers.x-vendor-id"
+          },
+          {
+            "label": "UUID",
+            "match": "CB3360F6-3E8D-47CE-AF0B-3BF10960BD3E",
+            "path": "request.headers.x-alias-id"
+          },
+          {
+            "label": "UUID",
+            "match": "BD49F462-C70C-412A-8374-90C0ED99A73F",
+            "path": "request.headers.x-request-id"
+          }
+        ]
+      },
+      {
+        "label": "device_branding",
+        "count": 60,
+        "examples": [
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.x-platform"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.body"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.x-platform"
+          }
+        ]
+      },
+      {
+        "label": "device_info",
+        "count": 118,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.x-os-version"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.body"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.x-os-version"
+          }
+        ]
+      }
+    ],
+    "contact_info": [
+      {
+        "label": "name",
+        "count": 1,
+        "examples": [
+          {
+            "label": "name",
+            "match": "Rose",
+            "path": "request.body"
+          }
+        ]
+      }
+    ],
+    "usage_data": [
+      {
+        "label": "major_brands",
+        "count": 176,
+        "examples": [
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "request.headers.x-url-scheme"
+          },
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "request.headers.x-url-scheme"
+          },
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "request.headers.x-url-scheme"
+          }
+        ]
+      }
+    ]
+  }
+}

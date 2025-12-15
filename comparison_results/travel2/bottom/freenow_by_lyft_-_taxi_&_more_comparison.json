@@ -1,0 +1,182 @@
+{
+  "app_info": {
+    "app_id": 357852748,
+    "app_name": "Freenow by Lyft - taxi & more",
+    "category": "travel2",
+    "level": "bottom"
+  },
+  "observed": {
+    "location_precise": true,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": true,
+    "diagnostics": false,
+    "sensitive_info": false
+  },
+  "claimed": {
+    "location_precise": true,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": true,
+    "diagnostics": true
+  },
+  "discrepancies": [
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "under_reporting": [],
+  "over_claiming": [
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "detection_details": {
+    "location": [
+      {
+        "label": "location",
+        "count": 451,
+        "examples": [
+          {
+            "label": "location",
+            "precision": "precise",
+            "match": "41.50351993743491,-81.63801524795744",
+            "path": "request.headers.x-location"
+          },
+          {
+            "label": "location",
+            "precision": "precise",
+            "match": "41.50550064832928,-81.64139660914547",
+            "path": "request.body"
+          },
+          {
+            "label": "location",
+            "precision": "precise",
+            "match": "41.50351907118599,-81.63800505551117",
+            "path": "request.headers.x-location"
+          }
+        ]
+      }
+    ],
+    "identifiers": [
+      {
+        "label": "device_info",
+        "count": 749,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.user-agent"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.body"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "response.headers.x-edge-user-agent"
+          }
+        ]
+      },
+      {
+        "label": "device_branding",
+        "count": 726,
+        "examples": [
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.user-agent"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.body"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "response.headers.x-edge-user-agent"
+          }
+        ]
+      },
+      {
+        "label": "UUID",
+        "count": 733,
+        "examples": [
+          {
+            "label": "UUID",
+            "match": "12F325E5-4A82-420D-8490-02FDB0030873",
+            "path": "request.headers.x-client-session-id"
+          },
+          {
+            "label": "UUID",
+            "match": "D24E20B0-D6EA-418A-A045-719DED99E60D",
+            "path": "request.body"
+          },
+          {
+            "label": "UUID",
+            "match": "a16d52f2-d383-4596-b127-e5e47d8354a9",
+            "path": "response.headers.x-request-id"
+          }
+        ]
+      }
+    ],
+    "contact_info": [
+      {
+        "label": "phone_number",
+        "count": 2,
+        "examples": [
+          {
+            "label": "phone_number",
+            "match": "3124012031",
+            "path": "request.body"
+          },
+          {
+            "label": "phone_number",
+            "match": "3124012031",
+            "path": "request.body"
+          }
+        ]
+      }
+    ],
+    "usage_data": [
+      {
+        "label": "major_brands",
+        "count": 63,
+        "examples": [
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "request.body"
+          },
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "request.body"
+          },
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "request.body"
+          }
+        ]
+      }
+    ]
+  }
+}

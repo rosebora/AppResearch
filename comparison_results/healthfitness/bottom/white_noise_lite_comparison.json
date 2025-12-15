@@ -1,0 +1,167 @@
+{
+  "app_info": {
+    "app_id": 292987597,
+    "app_name": "White Noise Lite",
+    "category": "healthfitness",
+    "level": "bottom"
+  },
+  "observed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": false,
+    "usage_data": true,
+    "diagnostics": false,
+    "sensitive_info": false
+  },
+  "claimed": {
+    "location_precise": false,
+    "location_coarse": true,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": false,
+    "contact_info": false,
+    "usage_data": true,
+    "diagnostics": true
+  },
+  "discrepancies": [
+    {
+      "category": "location_coarse",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location coarse but not detected in network traffic"
+    },
+    {
+      "category": "user_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects user id but doesn't disclose in privacy label"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "under_reporting": [
+    {
+      "category": "user_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects user id but doesn't disclose in privacy label"
+    }
+  ],
+  "over_claiming": [
+    {
+      "category": "location_coarse",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location coarse but not detected in network traffic"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "detection_details": {
+    "identifiers": [
+      {
+        "label": "UUID",
+        "count": 192,
+        "examples": [
+          {
+            "label": "UUID",
+            "match": "9ca165a9-d9fe-2ff6-d83d-d145a80b0d37",
+            "path": "request.url"
+          },
+          {
+            "label": "UUID",
+            "match": "9ca165a9-d9fe-2ff6-d83d-d145a80b0d37",
+            "path": "response.headers.location"
+          },
+          {
+            "label": "UUID",
+            "match": "b7222010-d0c7-413b-8833-294788ba5630",
+            "path": "response.headers.set-cookie"
+          }
+        ]
+      },
+      {
+        "label": "device_info",
+        "count": 258,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "request.url"
+          },
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "response.headers.location"
+          },
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "request.url"
+          }
+        ]
+      },
+      {
+        "label": "device_branding",
+        "count": 4,
+        "examples": [
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.url"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.url"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.url"
+          }
+        ]
+      }
+    ],
+    "usage_data": [
+      {
+        "label": "major_brands",
+        "count": 4460,
+        "examples": [
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "request.url"
+          },
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "request.headers.user-agent"
+          },
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "request.headers.referer"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "app_info": {
+    "app_id": 409882593,
+    "app_name": "Barron’s - Investing Insights",
+    "category": "news2",
+    "level": "bottom"
+  },
+  "observed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": true,
+    "diagnostics": false,
+    "sensitive_info": true
+  },
+  "claimed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": true,
+    "diagnostics": true
+  },
+  "discrepancies": [
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    },
+    {
+      "category": "sensitive_info",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects sensitive info but doesn't disclose in privacy label"
+    }
+  ],
+  "under_reporting": [
+    {
+      "category": "sensitive_info",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects sensitive info but doesn't disclose in privacy label"
+    },
+    {
+      "category": "sensitive_info",
+      "observed": true,
+      "claimed": false,
+      "severity": "CRITICAL",
+      "description": "Password transmitted in network traffic - security risk!"
+    }
+  ],
+  "over_claiming": [
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "detection_details": {
+    "identifiers": [
+      {
+        "label": "device_info",
+        "count": 129,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "response.headers.set-cookie"
+          },
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "request.headers.cookie"
+          },
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "response.headers.x-guploader-uploadid"
+          }
+        ]
+      },
+      {
+        "label": "UUID",
+        "count": 169,
+        "examples": [
+          {
+            "label": "UUID",
+            "match": "702FEAA3-2D9F-47C9-8127-3C18F0A15AB4",
+            "path": "request.headers.cookie"
+          },
+          {
+            "label": "UUID",
+            "match": "772abb27-aff3-4dcc-b7af-8ab66a56137a",
+            "path": "request.url"
+          },
+          {
+            "label": "UUID",
+            "match": "0cf17917-395b-4f25-91cc-db3bdd6044b0",
+            "path": "response.headers.x-goog-meta-oid"
+          }
+        ]
+      },
+      {
+        "label": "device_branding",
+        "count": 60,
+        "examples": [
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.os-name"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.os-name"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.os-name"
+          }
+        ]
+      }
+    ],
+    "contact_info": [
+      {
+        "label": "email",
+        "count": 1,
+        "examples": [
+          {
+            "label": "email",
+            "match": "cwrutesting123@gmail.com",
+            "path": "response.headers.google-accounts-signin"
+          }
+        ]
+      }
+    ],
+    "usage_data": [
+      {
+        "label": "major_brands",
+        "count": 618,
+        "examples": [
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "request.url"
+          },
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "request.headers.origin"
+          },
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "request.headers.user-agent"
+          }
+        ]
+      }
+    ],
+    "sensitive_info": [
+      {
+        "label": "password",
+        "count": 1,
+        "examples": [
+          {
+            "label": "password",
+            "match": "***REDACTED***",
+            "path": "request.body",
+            "severity": "CRITICAL"
+          }
+        ]
+      }
+    ]
+  }
+}

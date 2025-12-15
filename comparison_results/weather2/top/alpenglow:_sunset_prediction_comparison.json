@@ -1,0 +1,230 @@
+{
+  "app_info": {
+    "app_id": 978589174,
+    "app_name": "Alpenglow: Sunset Prediction",
+    "category": "weather2",
+    "level": "top"
+  },
+  "observed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": false,
+    "usage_data": true,
+    "diagnostics": false,
+    "sensitive_info": false
+  },
+  "claimed": {
+    "location_precise": true,
+    "location_coarse": true,
+    "identifiers": false,
+    "device_id": false,
+    "user_id": false,
+    "contact_info": false,
+    "usage_data": true,
+    "diagnostics": true
+  },
+  "discrepancies": [
+    {
+      "category": "location_precise",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location precise but not detected in network traffic"
+    },
+    {
+      "category": "location_coarse",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location coarse but not detected in network traffic"
+    },
+    {
+      "category": "identifiers",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects identifiers but doesn't disclose in privacy label"
+    },
+    {
+      "category": "device_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects device id but doesn't disclose in privacy label"
+    },
+    {
+      "category": "user_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects user id but doesn't disclose in privacy label"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "under_reporting": [
+    {
+      "category": "identifiers",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects identifiers but doesn't disclose in privacy label"
+    },
+    {
+      "category": "device_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects device id but doesn't disclose in privacy label"
+    },
+    {
+      "category": "user_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects user id but doesn't disclose in privacy label"
+    }
+  ],
+  "over_claiming": [
+    {
+      "category": "location_precise",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location precise but not detected in network traffic"
+    },
+    {
+      "category": "location_coarse",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location coarse but not detected in network traffic"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "detection_details": {
+    "identifiers": [
+      {
+        "label": "device_info",
+        "count": 74,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.x-apple-maps-os-version"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.body"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.x-apple-maps-os-version"
+          }
+        ]
+      },
+      {
+        "label": "UUID",
+        "count": 104,
+        "examples": [
+          {
+            "label": "UUID",
+            "match": "82DF6BC9-AE14-4726-B9F8-34BD638A17B6",
+            "path": "request.body"
+          },
+          {
+            "label": "UUID",
+            "match": "3bfeb255-a7d3-4ce8-a7c0-fbf0236d543b",
+            "path": "response.headers.x-rid"
+          },
+          {
+            "label": "UUID",
+            "match": "8da65d8e-6863-4ffa-9f31-393685533fd8",
+            "path": "response.headers.cdnuuid"
+          }
+        ]
+      },
+      {
+        "label": "device_branding",
+        "count": 17,
+        "examples": [
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.osPlatform"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.User-Agent"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.x-platform"
+          }
+        ]
+      }
+    ],
+    "usage_data": [
+      {
+        "label": "temperature_units",
+        "count": 26,
+        "examples": [
+          {
+            "label": "temperature_units",
+            "match": "F",
+            "path": "request.body"
+          },
+          {
+            "label": "temperature_units",
+            "match": "F",
+            "path": "request.body"
+          },
+          {
+            "label": "temperature_units",
+            "match": "F",
+            "path": "request.body"
+          }
+        ]
+      },
+      {
+        "label": "major_brands",
+        "count": 29,
+        "examples": [
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "response.headers.server"
+          },
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "response.headers.server"
+          },
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "response.headers.server"
+          }
+        ]
+      }
+    ]
+  }
+}

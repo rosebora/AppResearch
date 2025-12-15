@@ -1,0 +1,223 @@
+{
+  "app_info": {
+    "app_id": 1216396545,
+    "app_name": "Storm Radar: Weather Tracker",
+    "category": "weather2",
+    "level": "middle"
+  },
+  "observed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": false,
+    "usage_data": true,
+    "diagnostics": false,
+    "sensitive_info": false
+  },
+  "claimed": {
+    "location_precise": true,
+    "location_coarse": true,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": false,
+    "contact_info": false,
+    "usage_data": true,
+    "diagnostics": true
+  },
+  "discrepancies": [
+    {
+      "category": "location_precise",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location precise but not detected in network traffic"
+    },
+    {
+      "category": "location_coarse",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location coarse but not detected in network traffic"
+    },
+    {
+      "category": "user_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects user id but doesn't disclose in privacy label"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "under_reporting": [
+    {
+      "category": "user_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects user id but doesn't disclose in privacy label"
+    }
+  ],
+  "over_claiming": [
+    {
+      "category": "location_precise",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location precise but not detected in network traffic"
+    },
+    {
+      "category": "location_coarse",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location coarse but not detected in network traffic"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "detection_details": {
+    "identifiers": [
+      {
+        "label": "device_info",
+        "count": 121,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.url"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.url"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.url"
+          }
+        ]
+      },
+      {
+        "label": "device_branding",
+        "count": 71,
+        "examples": [
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.url"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.url"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.url"
+          }
+        ]
+      },
+      {
+        "label": "UUID",
+        "count": 91,
+        "examples": [
+          {
+            "label": "UUID",
+            "match": "D9997FA9-8E42-4B9B-9957-300AF3E011F9",
+            "path": "request.body"
+          },
+          {
+            "label": "UUID",
+            "match": "D9997FA9-8E42-4B9B-9957-300AF3E011F9",
+            "path": "request.body"
+          },
+          {
+            "label": "UUID",
+            "match": "B9207690-D1CF-4BA3-ADEF-EBA6890C495E",
+            "path": "request.body"
+          }
+        ]
+      }
+    ],
+    "usage_data": [
+      {
+        "label": "major_brands",
+        "count": 602,
+        "examples": [
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "request.url"
+          },
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "request.headers.user-agent"
+          },
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "response.headers.p3p"
+          }
+        ]
+      },
+      {
+        "label": "temperature_units",
+        "count": 144,
+        "examples": [
+          {
+            "label": "temperature_units",
+            "match": "c",
+            "path": "request.url"
+          },
+          {
+            "label": "temperature_units",
+            "match": "f",
+            "path": "response.headers.content-disposition"
+          },
+          {
+            "label": "temperature_units",
+            "match": "c",
+            "path": "request.url"
+          }
+        ]
+      },
+      {
+        "label": "wind_units",
+        "count": 6,
+        "examples": [
+          {
+            "label": "wind_units",
+            "match": "mph",
+            "path": "request.body"
+          },
+          {
+            "label": "wind_units",
+            "match": "mph",
+            "path": "request.url"
+          },
+          {
+            "label": "wind_units",
+            "match": "mph",
+            "path": "request.url"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "app_info": {
+    "app_id": 333903271,
+    "app_name": "X",
+    "category": "news2",
+    "level": "top"
+  },
+  "observed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": false,
+    "usage_data": true,
+    "diagnostics": false,
+    "sensitive_info": false
+  },
+  "claimed": {
+    "location_precise": true,
+    "location_coarse": true,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": true,
+    "diagnostics": true
+  },
+  "discrepancies": [
+    {
+      "category": "location_precise",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location precise but not detected in network traffic"
+    },
+    {
+      "category": "location_coarse",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location coarse but not detected in network traffic"
+    },
+    {
+      "category": "contact_info",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims contact info but not detected in network traffic"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "under_reporting": [],
+  "over_claiming": [
+    {
+      "category": "location_precise",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location precise but not detected in network traffic"
+    },
+    {
+      "category": "location_coarse",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location coarse but not detected in network traffic"
+    },
+    {
+      "category": "contact_info",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims contact info but not detected in network traffic"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "detection_details": {
+    "identifiers": [
+      {
+        "label": "device_info",
+        "count": 9,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.x-apple-maps-os-version"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.body"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.body"
+          }
+        ]
+      },
+      {
+        "label": "UUID",
+        "count": 5,
+        "examples": [
+          {
+            "label": "UUID",
+            "match": "16EE767B-F55E-4541-B44E-D3DC7BCD26BB",
+            "path": "request.body"
+          },
+          {
+            "label": "UUID",
+            "match": "51e018c7-bda2-4eb2-809b-4d047b0eaacb",
+            "path": "response.headers.x-rid"
+          },
+          {
+            "label": "UUID",
+            "match": "f3fee218-f9da-4753-8e03-8149094994f0",
+            "path": "response.headers.cdnuuid"
+          }
+        ]
+      },
+      {
+        "label": "device_branding",
+        "count": 9,
+        "examples": [
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.user-agent"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.user-agent"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.user-agent"
+          }
+        ]
+      }
+    ],
+    "usage_data": [
+      {
+        "label": "temperature_units",
+        "count": 10,
+        "examples": [
+          {
+            "label": "temperature_units",
+            "match": "F",
+            "path": "request.body"
+          },
+          {
+            "label": "temperature_units",
+            "match": "c",
+            "path": "response.headers.x-fb-connection-quality"
+          },
+          {
+            "label": "temperature_units",
+            "match": "c",
+            "path": "response.headers.x-fb-connection-quality"
+          }
+        ]
+      },
+      {
+        "label": "major_brands",
+        "count": 10,
+        "examples": [
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "response.headers.server"
+          },
+          {
+            "label": "major_brands",
+            "match": "facebook",
+            "path": "request.url"
+          },
+          {
+            "label": "major_brands",
+            "match": "facebook",
+            "path": "request.url"
+          }
+        ]
+      }
+    ]
+  }
+}

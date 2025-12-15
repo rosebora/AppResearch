@@ -1,0 +1,138 @@
+{
+  "app_info": {
+    "app_id": 6739025809,
+    "app_name": "Health Monitor: Blood Sugar",
+    "category": "healthfitness",
+    "level": "middle"
+  },
+  "observed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": false,
+    "usage_data": true,
+    "diagnostics": false,
+    "sensitive_info": false
+  },
+  "claimed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": false,
+    "contact_info": false,
+    "usage_data": true,
+    "diagnostics": false
+  },
+  "discrepancies": [
+    {
+      "category": "user_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects user id but doesn't disclose in privacy label"
+    }
+  ],
+  "under_reporting": [
+    {
+      "category": "user_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects user id but doesn't disclose in privacy label"
+    }
+  ],
+  "over_claiming": [],
+  "detection_details": {
+    "identifiers": [
+      {
+        "label": "device_info",
+        "count": 108,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.user-agent"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "response.headers.x-true-cache-key"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.user-agent"
+          }
+        ]
+      },
+      {
+        "label": "device_branding",
+        "count": 35,
+        "examples": [
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.user-agent"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "response.headers.x-true-cache-key"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.user-agent"
+          }
+        ]
+      },
+      {
+        "label": "UUID",
+        "count": 66,
+        "examples": [
+          {
+            "label": "UUID",
+            "match": "5a574bea-d074-b8da-5298-2a02df449e26",
+            "path": "response.headers.x-apple-request-uuid"
+          },
+          {
+            "label": "UUID",
+            "match": "9e154373-cb03-56b2-a009-4162750953b2",
+            "path": "response.headers.x-apple-request-uuid"
+          },
+          {
+            "label": "UUID",
+            "match": "C240CC8B-237A-48AA-A693-68254CC1B358",
+            "path": "request.body"
+          }
+        ]
+      }
+    ],
+    "usage_data": [
+      {
+        "label": "major_brands",
+        "count": 340,
+        "examples": [
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "response.headers.x-true-cache-key"
+          },
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "response.headers.vary"
+          },
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "response.headers.x-true-cache-key"
+          }
+        ]
+      }
+    ]
+  }
+}

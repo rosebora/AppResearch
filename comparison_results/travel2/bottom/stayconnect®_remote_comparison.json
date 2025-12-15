@@ -1,0 +1,113 @@
+{
+  "app_info": {
+    "app_id": 6443801825,
+    "app_name": "stayconnect® remote",
+    "category": "travel2",
+    "level": "bottom"
+  },
+  "observed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": false,
+    "usage_data": false,
+    "diagnostics": false,
+    "sensitive_info": false
+  },
+  "claimed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": false,
+    "user_id": true,
+    "contact_info": false,
+    "usage_data": true,
+    "diagnostics": true
+  },
+  "discrepancies": [
+    {
+      "category": "device_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects device id but doesn't disclose in privacy label"
+    },
+    {
+      "category": "usage_data",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims usage data but not detected in network traffic"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "under_reporting": [
+    {
+      "category": "device_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects device id but doesn't disclose in privacy label"
+    }
+  ],
+  "over_claiming": [
+    {
+      "category": "usage_data",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims usage data but not detected in network traffic"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "detection_details": {
+    "identifiers": [
+      {
+        "label": "device_info",
+        "count": 1,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.body"
+          }
+        ]
+      },
+      {
+        "label": "UUID",
+        "count": 4,
+        "examples": [
+          {
+            "label": "UUID",
+            "match": "0ba2aa5a-aea2-11f0-8a3f-f5aa31ed4db6",
+            "path": "request.body"
+          },
+          {
+            "label": "UUID",
+            "match": "B79AE6AE-B4FA-4317-95DE-BBB7CB3AD253",
+            "path": "request.url"
+          },
+          {
+            "label": "UUID",
+            "match": "B79AE6AE-B4FA-4317-95DE-BBB7CB3AD253",
+            "path": "request.url"
+          }
+        ]
+      }
+    ]
+  }
+}

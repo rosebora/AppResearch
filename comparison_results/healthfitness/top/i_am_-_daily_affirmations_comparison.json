@@ -1,0 +1,156 @@
+{
+  "app_info": {
+    "app_id": 874656917,
+    "app_name": "I am - Daily Affirmations",
+    "category": "healthfitness",
+    "level": "top"
+  },
+  "observed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": true,
+    "diagnostics": false,
+    "sensitive_info": false
+  },
+  "claimed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": true,
+    "diagnostics": true
+  },
+  "discrepancies": [
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "under_reporting": [],
+  "over_claiming": [
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "detection_details": {
+    "identifiers": [
+      {
+        "label": "device_info",
+        "count": 78,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.user-agent"
+          },
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "request.body"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.User-Agent"
+          }
+        ]
+      },
+      {
+        "label": "device_branding",
+        "count": 40,
+        "examples": [
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.user-agent"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.body"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.osPlatform"
+          }
+        ]
+      },
+      {
+        "label": "UUID",
+        "count": 45,
+        "examples": [
+          {
+            "label": "UUID",
+            "match": "90E4FD08-8009-4BA2-940C-4FABF7AD1EA5",
+            "path": "request.body"
+          },
+          {
+            "label": "UUID",
+            "match": "33F28DE5-10E4-4DD1-83CB-47293A9009C7",
+            "path": "request.body"
+          },
+          {
+            "label": "UUID",
+            "match": "33F28DE5-10E4-4DD1-83CB-47293A9009C7",
+            "path": "request.body"
+          }
+        ]
+      }
+    ],
+    "contact_info": [
+      {
+        "label": "name",
+        "count": 2,
+        "examples": [
+          {
+            "label": "name",
+            "match": "Rose",
+            "path": "request.url"
+          },
+          {
+            "label": "name",
+            "match": "Rose",
+            "path": "request.body"
+          }
+        ]
+      }
+    ],
+    "usage_data": [
+      {
+        "label": "major_brands",
+        "count": 446,
+        "examples": [
+          {
+            "label": "major_brands",
+            "match": "facebook",
+            "path": "request.url"
+          },
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "request.headers.user-agent"
+          },
+          {
+            "label": "major_brands",
+            "match": "facebook",
+            "path": "response.headers.reporting-endpoints"
+          }
+        ]
+      }
+    ]
+  }
+}

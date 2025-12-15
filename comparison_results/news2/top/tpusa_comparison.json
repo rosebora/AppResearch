@@ -1,0 +1,175 @@
+{
+  "app_info": {
+    "app_id": 1644706747,
+    "app_name": "TPUSA",
+    "category": "news2",
+    "level": "top"
+  },
+  "observed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": true,
+    "diagnostics": false,
+    "sensitive_info": false
+  },
+  "claimed": {
+    "location_precise": true,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": true,
+    "diagnostics": true
+  },
+  "discrepancies": [
+    {
+      "category": "location_precise",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location precise but not detected in network traffic"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "under_reporting": [],
+  "over_claiming": [
+    {
+      "category": "location_precise",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location precise but not detected in network traffic"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "detection_details": {
+    "identifiers": [
+      {
+        "label": "device_info",
+        "count": 35,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "request.headers.Authorization"
+          },
+          {
+            "label": "device_info",
+            "match": "CQV7M09JTP",
+            "path": "request.body"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.x-apple-maps-os-version"
+          }
+        ]
+      },
+      {
+        "label": "UUID",
+        "count": 25,
+        "examples": [
+          {
+            "label": "UUID",
+            "match": "AD4F60EA-43FE-4E6B-A754-7369C2D9539D",
+            "path": "request.body"
+          },
+          {
+            "label": "UUID",
+            "match": "68f1abe3-ebfb-472c-839d-345640eb1969",
+            "path": "response.headers.X-Apple-Request-UUID"
+          },
+          {
+            "label": "UUID",
+            "match": "8691FB16-C508-4406-B73B-ACF0D3541E20",
+            "path": "request.body"
+          }
+        ]
+      },
+      {
+        "label": "device_branding",
+        "count": 26,
+        "examples": [
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.osPlatform"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.User-Agent"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.x-client-version"
+          }
+        ]
+      }
+    ],
+    "contact_info": [
+      {
+        "label": "phone_number",
+        "count": 4,
+        "examples": [
+          {
+            "label": "phone_number",
+            "match": "3124012031",
+            "path": "request.body"
+          },
+          {
+            "label": "phone_number",
+            "match": "3124012031",
+            "path": "request.body"
+          },
+          {
+            "label": "phone_number",
+            "match": "3124012031",
+            "path": "request.body"
+          }
+        ]
+      }
+    ],
+    "usage_data": [
+      {
+        "label": "major_brands",
+        "count": 43,
+        "examples": [
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "response.headers.Server"
+          },
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "response.headers.access-control-expose-headers"
+          },
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "request.headers.user-agent"
+          }
+        ]
+      }
+    ]
+  }
+}

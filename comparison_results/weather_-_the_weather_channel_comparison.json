@@ -1,0 +1,213 @@
+{
+  "app_info": {
+    "app_id": 295646461,
+    "app_name": "Weather - The Weather Channel",
+    "category": "weather2",
+    "level": "top"
+  },
+  "observed": {
+    "location_precise": false,
+    "location_coarse": true,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": false,
+    "usage_data": true,
+    "diagnostics": false,
+    "sensitive_info": false
+  },
+  "claimed": {
+    "location_precise": true,
+    "location_coarse": true,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": true,
+    "diagnostics": true
+  },
+  "discrepancies": [
+    {
+      "category": "location_precise",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location precise but not detected in network traffic"
+    },
+    {
+      "category": "contact_info",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims contact info but not detected in network traffic"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "under_reporting": [],
+  "over_claiming": [
+    {
+      "category": "location_precise",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location precise but not detected in network traffic"
+    },
+    {
+      "category": "contact_info",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims contact info but not detected in network traffic"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "detection_details": {
+    "location": [
+      {
+        "label": "location",
+        "count": 68,
+        "examples": [
+          {
+            "label": "location",
+            "precision": "coarse",
+            "match": "41.50,-81.69",
+            "path": "request.body"
+          },
+          {
+            "label": "location",
+            "precision": "coarse",
+            "match": "41.4995,-81.6959",
+            "path": "response.headers.twc-geoip-latlong"
+          },
+          {
+            "label": "location",
+            "precision": "coarse",
+            "match": "41.50,-81.69",
+            "path": "request.body"
+          }
+        ]
+      }
+    ],
+    "identifiers": [
+      {
+        "label": "device_info",
+        "count": 1068,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.referer"
+          },
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "request.headers.cookie"
+          },
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "request.body"
+          }
+        ]
+      },
+      {
+        "label": "device_branding",
+        "count": 1016,
+        "examples": [
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.referer"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.body"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.referer"
+          }
+        ]
+      },
+      {
+        "label": "UUID",
+        "count": 711,
+        "examples": [
+          {
+            "label": "UUID",
+            "match": "F60221D3-3F91-4DDF-973A-F38397EA583E",
+            "path": "request.body"
+          },
+          {
+            "label": "UUID",
+            "match": "86BFE820-8CB4-4817-BB12-5A2DC8ADCBC9",
+            "path": "request.body"
+          },
+          {
+            "label": "UUID",
+            "match": "6682aeab-0f20-49c3-9b13-da68e76da3ff",
+            "path": "response.headers.x-rid"
+          }
+        ]
+      }
+    ],
+    "usage_data": [
+      {
+        "label": "major_brands",
+        "count": 1664,
+        "examples": [
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "request.url"
+          },
+          {
+            "label": "major_brands",
+            "match": "google",
+            "path": "request.headers.origin"
+          },
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "request.headers.user-agent"
+          }
+        ]
+      },
+      {
+        "label": "temperature_units",
+        "count": 122,
+        "examples": [
+          {
+            "label": "temperature_units",
+            "match": "f",
+            "path": "request.body"
+          },
+          {
+            "label": "temperature_units",
+            "match": "f",
+            "path": "request.url"
+          },
+          {
+            "label": "temperature_units",
+            "match": "f",
+            "path": "request.body"
+          }
+        ]
+      }
+    ]
+  }
+}

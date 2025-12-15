@@ -1,0 +1,180 @@
+{
+  "app_info": {
+    "app_id": 367003839,
+    "app_name": "Booking.com: Hotels & Travel",
+    "category": "travel2",
+    "level": "top"
+  },
+  "observed": {
+    "location_precise": false,
+    "location_coarse": true,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": false,
+    "usage_data": true,
+    "diagnostics": false,
+    "sensitive_info": false
+  },
+  "claimed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": false,
+    "contact_info": false,
+    "usage_data": false,
+    "diagnostics": false
+  },
+  "discrepancies": [
+    {
+      "category": "location_coarse",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects location coarse but doesn't disclose in privacy label"
+    },
+    {
+      "category": "user_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects user id but doesn't disclose in privacy label"
+    },
+    {
+      "category": "usage_data",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects usage data but doesn't disclose in privacy label"
+    }
+  ],
+  "under_reporting": [
+    {
+      "category": "location_coarse",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects location coarse but doesn't disclose in privacy label"
+    },
+    {
+      "category": "user_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects user id but doesn't disclose in privacy label"
+    },
+    {
+      "category": "usage_data",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects usage data but doesn't disclose in privacy label"
+    }
+  ],
+  "over_claiming": [],
+  "detection_details": {
+    "location": [
+      {
+        "label": "location",
+        "count": 1,
+        "examples": [
+          {
+            "label": "location",
+            "precision": "coarse",
+            "match": "44013",
+            "path": "response.headers.x-amzn-waf-challenge-id"
+          }
+        ]
+      }
+    ],
+    "identifiers": [
+      {
+        "label": "device_branding",
+        "count": 265,
+        "examples": [
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.referer"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.x-diagnostic"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.x-app-version"
+          }
+        ]
+      },
+      {
+        "label": "UUID",
+        "count": 459,
+        "examples": [
+          {
+            "label": "UUID",
+            "match": "3CB5FE26-7D73-4D83-816D-F2F8AF9B8C9C",
+            "path": "request.headers.referer"
+          },
+          {
+            "label": "UUID",
+            "match": "6337331d-0347-4048-9aa6-c5a8306058a4",
+            "path": "request.headers.cookie"
+          },
+          {
+            "label": "UUID",
+            "match": "3CB5FE26-7D73-4D83-816D-F2F8AF9B8C9C",
+            "path": "request.headers.x-user-experience-id"
+          }
+        ]
+      },
+      {
+        "label": "device_info",
+        "count": 724,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "request.headers.cookie"
+          },
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "response.headers.akamai-request-bc"
+          },
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "request.headers.cookie"
+          }
+        ]
+      }
+    ],
+    "usage_data": [
+      {
+        "label": "major_brands",
+        "count": 520,
+        "examples": [
+          {
+            "label": "major_brands",
+            "match": "adobe",
+            "path": "request.headers.referer"
+          },
+          {
+            "label": "major_brands",
+            "match": "adobe",
+            "path": "request.headers.cookie"
+          },
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "request.headers.user-agent"
+          }
+        ]
+      }
+    ]
+  }
+}

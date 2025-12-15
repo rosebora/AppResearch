@@ -1,0 +1,153 @@
+{
+  "app_info": {
+    "app_id": 1085047737,
+    "app_name": "Bookly - TBR Book Tracker",
+    "category": "books",
+    "level": "middle"
+  },
+  "observed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": false,
+    "usage_data": true,
+    "diagnostics": false,
+    "sensitive_info": false
+  },
+  "claimed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": false,
+    "contact_info": false,
+    "usage_data": true,
+    "diagnostics": true
+  },
+  "discrepancies": [
+    {
+      "category": "user_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects user id but doesn't disclose in privacy label"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "under_reporting": [
+    {
+      "category": "user_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects user id but doesn't disclose in privacy label"
+    }
+  ],
+  "over_claiming": [
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "detection_details": {
+    "identifiers": [
+      {
+        "label": "device_info",
+        "count": 87,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.user-agent"
+          },
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "response.headers.x-daiquiri-instance"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "response.headers.x-true-cache-key"
+          }
+        ]
+      },
+      {
+        "label": "device_branding",
+        "count": 41,
+        "examples": [
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.user-agent"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "response.headers.x-true-cache-key"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.user-agent"
+          }
+        ]
+      },
+      {
+        "label": "UUID",
+        "count": 58,
+        "examples": [
+          {
+            "label": "UUID",
+            "match": "75efed77-8a28-9509-092e-176ae9b75ba9",
+            "path": "response.headers.x-apple-request-uuid"
+          },
+          {
+            "label": "UUID",
+            "match": "9fd18f4a-b930-d9a2-f825-ddf79c351b07",
+            "path": "response.headers.x-apple-request-uuid"
+          },
+          {
+            "label": "UUID",
+            "match": "9fd18f4a-b930-d9a2-f825-ddf79c351b07",
+            "path": "response.headers.x-apple-request-uuid"
+          }
+        ]
+      }
+    ],
+    "usage_data": [
+      {
+        "label": "major_brands",
+        "count": 174,
+        "examples": [
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "response.headers.x-true-cache-key"
+          },
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "response.headers.vary"
+          },
+          {
+            "label": "major_brands",
+            "match": "Apple",
+            "path": "response.headers.x-true-cache-key"
+          }
+        ]
+      }
+    ]
+  }
+}

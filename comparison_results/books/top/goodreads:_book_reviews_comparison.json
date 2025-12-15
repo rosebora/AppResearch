@@ -1,0 +1,151 @@
+{
+  "app_info": {
+    "app_id": 355833469,
+    "app_name": "Goodreads: Book Reviews",
+    "category": "books",
+    "level": "top"
+  },
+  "observed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": true,
+    "diagnostics": false,
+    "sensitive_info": false
+  },
+  "claimed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": true,
+    "diagnostics": true
+  },
+  "discrepancies": [
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "under_reporting": [],
+  "over_claiming": [
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "detection_details": {
+    "identifiers": [
+      {
+        "label": "device_info",
+        "count": 193,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.User-Agent"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.body"
+          },
+          {
+            "label": "device_info",
+            "match": "17.5.1",
+            "path": "request.headers.x-gr-os-version"
+          }
+        ]
+      },
+      {
+        "label": "device_branding",
+        "count": 98,
+        "examples": [
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.User-Agent"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.body"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.x-gr-application"
+          }
+        ]
+      },
+      {
+        "label": "UUID",
+        "count": 179,
+        "examples": [
+          {
+            "label": "UUID",
+            "match": "ea67ee16-074b-4aa7-8e88-b8facc3c6892",
+            "path": "response.headers.x-amzn-RequestId"
+          },
+          {
+            "label": "UUID",
+            "match": "786005ed-8f5a-4d17-8492-a48fb458d5a3",
+            "path": "request.body"
+          },
+          {
+            "label": "UUID",
+            "match": "835d9f39-dedc-4f4c-acd7-ff90bcc45977",
+            "path": "response.headers.x-amzn-requestid"
+          }
+        ]
+      }
+    ],
+    "contact_info": [
+      {
+        "label": "name",
+        "count": 1,
+        "examples": [
+          {
+            "label": "name",
+            "match": "Rose",
+            "path": "request.body"
+          }
+        ]
+      }
+    ],
+    "usage_data": [
+      {
+        "label": "major_brands",
+        "count": 709,
+        "examples": [
+          {
+            "label": "major_brands",
+            "match": "amazon",
+            "path": "request.url"
+          },
+          {
+            "label": "major_brands",
+            "match": "amazon",
+            "path": "request.headers.Host"
+          },
+          {
+            "label": "major_brands",
+            "match": "amazon",
+            "path": "request.url"
+          }
+        ]
+      }
+    ]
+  }
+}

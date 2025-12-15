@@ -1,0 +1,195 @@
+{
+  "app_info": {
+    "app_id": 344542975,
+    "app_name": "Southwest Airlines: Travel App",
+    "category": "travel2",
+    "level": "top"
+  },
+  "observed": {
+    "location_precise": false,
+    "location_coarse": false,
+    "identifiers": true,
+    "device_id": true,
+    "user_id": true,
+    "contact_info": false,
+    "usage_data": true,
+    "diagnostics": false,
+    "sensitive_info": false
+  },
+  "claimed": {
+    "location_precise": true,
+    "location_coarse": true,
+    "identifiers": true,
+    "device_id": false,
+    "user_id": true,
+    "contact_info": true,
+    "usage_data": true,
+    "diagnostics": true
+  },
+  "discrepancies": [
+    {
+      "category": "location_precise",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location precise but not detected in network traffic"
+    },
+    {
+      "category": "location_coarse",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location coarse but not detected in network traffic"
+    },
+    {
+      "category": "device_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects device id but doesn't disclose in privacy label"
+    },
+    {
+      "category": "contact_info",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims contact info but not detected in network traffic"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "under_reporting": [
+    {
+      "category": "device_id",
+      "observed": true,
+      "claimed": false,
+      "severity": "under_reporting",
+      "description": "App collects device id but doesn't disclose in privacy label"
+    }
+  ],
+  "over_claiming": [
+    {
+      "category": "location_precise",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location precise but not detected in network traffic"
+    },
+    {
+      "category": "location_coarse",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims location coarse but not detected in network traffic"
+    },
+    {
+      "category": "contact_info",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims contact info but not detected in network traffic"
+    },
+    {
+      "category": "diagnostics",
+      "observed": false,
+      "claimed": true,
+      "severity": "over_claiming",
+      "description": "App claims diagnostics but not detected in network traffic"
+    }
+  ],
+  "detection_details": {
+    "identifiers": [
+      {
+        "label": "device_info",
+        "count": 97,
+        "examples": [
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "request.headers.x-dublriiu-a"
+          },
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "request.headers.x-dublriiu-a"
+          },
+          {
+            "label": "device_info",
+            "match": "SE",
+            "path": "request.headers.x-dublriiu-e"
+          }
+        ]
+      },
+      {
+        "label": "UUID",
+        "count": 118,
+        "examples": [
+          {
+            "label": "UUID",
+            "match": "6337331d-0347-4048-9aa6-c5a8306058a4",
+            "path": "request.headers.cookie"
+          },
+          {
+            "label": "UUID",
+            "match": "3CB5FE26-7D73-4D83-816D-F2F8AF9B8C9C",
+            "path": "request.headers.x-user-experience-id"
+          },
+          {
+            "label": "UUID",
+            "match": "56b2ddd5-182e-4e01-b6e8-3e50b271b8de",
+            "path": "response.headers.x-amzn-requestid"
+          }
+        ]
+      },
+      {
+        "label": "device_branding",
+        "count": 90,
+        "examples": [
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.x-app-version"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.x-app-version"
+          },
+          {
+            "label": "device_branding",
+            "match": "iOS",
+            "path": "request.headers.x-app-version"
+          }
+        ]
+      }
+    ],
+    "usage_data": [
+      {
+        "label": "major_brands",
+        "count": 99,
+        "examples": [
+          {
+            "label": "major_brands",
+            "match": "fls",
+            "path": "request.headers.x-dublriiu-a"
+          },
+          {
+            "label": "major_brands",
+            "match": "fls",
+            "path": "request.headers.x-dublriiu-a"
+          },
+          {
+            "label": "major_brands",
+            "match": "fls",
+            "path": "request.headers.x-dublriiu-a"
+          }
+        ]
+      }
+    ]
+  }
+}
