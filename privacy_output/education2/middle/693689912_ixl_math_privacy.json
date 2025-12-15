@@ -1,0 +1,71 @@
+{
+  "appid": 693689912,
+  "app_name": "IXL - Math",
+  "category": "education2",
+  "level": "middle",
+  "privacy": {
+    "header": null,
+    "cards": [
+      {
+        "title": "Data Linked to You",
+        "detail": "The following data, which may be collected and linked to your identity, may be used for the following purposes:",
+        "categories": [
+          {
+            "title": "App Functionality: User Content",
+            "dataTypes": [
+              "Customer Support"
+            ]
+          },
+          {
+            "title": "App Functionality: Identifiers",
+            "dataTypes": [
+              "User ID"
+            ]
+          },
+          {
+            "title": "App Functionality: Diagnostics",
+            "dataTypes": [
+              "Crash Data"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Data Not Linked to You",
+        "detail": "The following data, which may be collected but is not linked to your identity, may be used for the following purposes:",
+        "categories": [
+          {
+            "title": "Developer\u00e2\u0080\u0099s Advertising or Marketing: Location",
+            "dataTypes": [
+              "Coarse Location"
+            ]
+          },
+          {
+            "title": "Analytics: Usage Data",
+            "dataTypes": [
+              "Product Interaction"
+            ]
+          },
+          {
+            "title": "App Functionality: Location",
+            "dataTypes": [
+              "Coarse Location"
+            ]
+          },
+          {
+            "title": "App Functionality: Usage Data",
+            "dataTypes": [
+              "Product Interaction"
+            ]
+          },
+          {
+            "title": "App Functionality: Diagnostics",
+            "dataTypes": [
+              "Performance Data"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

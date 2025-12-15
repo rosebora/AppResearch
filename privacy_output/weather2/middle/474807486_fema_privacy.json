@@ -1,0 +1,29 @@
+{
+  "appid": 474807486,
+  "app_name": "FEMA",
+  "category": "weather2",
+  "level": "middle",
+  "privacy": {
+    "header": null,
+    "cards": [
+      {
+        "title": "Data Not Linked to You",
+        "detail": "The following data, which may be collected but is not linked to your identity, may be used for the following purposes:",
+        "categories": [
+          {
+            "title": "Analytics: Usage Data",
+            "dataTypes": [
+              "Product Interaction"
+            ]
+          },
+          {
+            "title": "Analytics: Diagnostics",
+            "dataTypes": [
+              "Crash Data"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

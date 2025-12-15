@@ -1,0 +1,16 @@
+{
+  "appid": 1569880508,
+  "app_name": "CodeRED Mobile Alert",
+  "category": "news2",
+  "level": "bottom",
+  "privacy": {
+    "header": null,
+    "cards": [
+      {
+        "title": "Data Not Collected",
+        "detail": "The developer does not collect any data from this app.",
+        "categories": []
+      }
+    ]
+  }
+}

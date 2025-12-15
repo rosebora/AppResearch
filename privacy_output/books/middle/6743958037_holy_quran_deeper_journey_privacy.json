@@ -1,0 +1,101 @@
+{
+  "appid": 6743958037,
+  "app_name": "Holy Quran - Deeper Journey",
+  "category": "books",
+  "level": "middle",
+  "privacy": {
+    "header": null,
+    "cards": [
+      {
+        "title": "Data Used to Track You",
+        "detail": "The following data may be used to track you across apps and websites owned by other companies:",
+        "categories": [
+          {
+            "title": "Identifiers",
+            "dataTypes": [
+              "Identifiers"
+            ]
+          },
+          {
+            "title": "Usage Data",
+            "dataTypes": [
+              "Usage Data"
+            ]
+          },
+          {
+            "title": "Diagnostics",
+            "dataTypes": [
+              "Diagnostics"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Data Linked to You",
+        "detail": "The following data, which may be collected and linked to your identity, may be used for the following purposes:",
+        "categories": [
+          {
+            "title": "Third-Party Advertising: Identifiers",
+            "dataTypes": [
+              "Device ID"
+            ]
+          },
+          {
+            "title": "Third-Party Advertising: Usage Data",
+            "dataTypes": [
+              "Advertising Data"
+            ]
+          },
+          {
+            "title": "Third-Party Advertising: Diagnostics",
+            "dataTypes": [
+              "Crash Data"
+            ]
+          },
+          {
+            "title": "Developer\u00e2\u0080\u0099s Advertising or Marketing: Identifiers",
+            "dataTypes": [
+              "Device ID"
+            ]
+          },
+          {
+            "title": "Developer\u00e2\u0080\u0099s Advertising or Marketing: Usage Data",
+            "dataTypes": [
+              "Advertising Data"
+            ]
+          },
+          {
+            "title": "Developer\u00e2\u0080\u0099s Advertising or Marketing: Diagnostics",
+            "dataTypes": [
+              "Crash Data"
+            ]
+          },
+          {
+            "title": "Analytics: Usage Data",
+            "dataTypes": [
+              "Advertising Data"
+            ]
+          },
+          {
+            "title": "Analytics: Diagnostics",
+            "dataTypes": [
+              "Crash Data"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Data Not Linked to You",
+        "detail": "The following data, which may be collected but is not linked to your identity, may be used for the following purposes:",
+        "categories": [
+          {
+            "title": "App Functionality: Location",
+            "dataTypes": [
+              "Coarse Location"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

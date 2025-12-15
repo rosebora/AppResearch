@@ -1,0 +1,55 @@
+{
+  "appid": 464254577,
+  "app_name": "Strong Workout Tracker Gym Log",
+  "category": "healthfitness",
+  "level": "bottom",
+  "privacy": {
+    "header": null,
+    "cards": [
+      {
+        "title": "Data Linked to You",
+        "detail": "The following data, which may be collected and linked to your identity, may be used for the following purposes:",
+        "categories": [
+          {
+            "title": "App Functionality: Health & Fitness",
+            "dataTypes": [
+              "Health",
+              "Fitness"
+            ]
+          },
+          {
+            "title": "App Functionality: Purchases",
+            "dataTypes": [
+              "Purchase History"
+            ]
+          },
+          {
+            "title": "App Functionality: Contact Info",
+            "dataTypes": [
+              "Email Address"
+            ]
+          },
+          {
+            "title": "App Functionality: Identifiers",
+            "dataTypes": [
+              "User ID",
+              "Device ID"
+            ]
+          },
+          {
+            "title": "App Functionality: Diagnostics",
+            "dataTypes": [
+              "Crash Data"
+            ]
+          },
+          {
+            "title": "App Functionality: Other Data",
+            "dataTypes": [
+              "Other Data Types"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

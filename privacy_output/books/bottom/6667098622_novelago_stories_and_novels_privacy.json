@@ -1,0 +1,111 @@
+{
+  "appid": 6667098622,
+  "app_name": "NovelaGo: Stories and Novels",
+  "category": "books",
+  "level": "bottom",
+  "privacy": {
+    "header": null,
+    "cards": [
+      {
+        "title": "Data Used to Track You",
+        "detail": "The following data may be used to track you across apps and websites owned by other companies:",
+        "categories": [
+          {
+            "title": "Contact Info",
+            "dataTypes": [
+              "Contact Info"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Data Linked to You",
+        "detail": "The following data, which may be collected and linked to your identity, may be used for the following purposes:",
+        "categories": [
+          {
+            "title": "Analytics: Purchases",
+            "dataTypes": [
+              "Purchase History"
+            ]
+          },
+          {
+            "title": "Product Personalization: Purchases",
+            "dataTypes": [
+              "Purchase History"
+            ]
+          },
+          {
+            "title": "Product Personalization: Contact Info",
+            "dataTypes": [
+              "Email Address"
+            ]
+          },
+          {
+            "title": "Product Personalization: User Content",
+            "dataTypes": [
+              "Photos or Videos"
+            ]
+          },
+          {
+            "title": "Product Personalization: Identifiers",
+            "dataTypes": [
+              "User ID",
+              "Device ID"
+            ]
+          },
+          {
+            "title": "App Functionality: Purchases",
+            "dataTypes": [
+              "Purchase History"
+            ]
+          },
+          {
+            "title": "App Functionality: Contact Info",
+            "dataTypes": [
+              "Email Address"
+            ]
+          },
+          {
+            "title": "App Functionality: User Content",
+            "dataTypes": [
+              "Customer Support"
+            ]
+          },
+          {
+            "title": "App Functionality: Identifiers",
+            "dataTypes": [
+              "User ID",
+              "Device ID"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Data Not Linked to You",
+        "detail": "The following data, which may be collected but is not linked to your identity, may be used for the following purposes:",
+        "categories": [
+          {
+            "title": "Analytics: Usage Data",
+            "dataTypes": [
+              "Product Interaction"
+            ]
+          },
+          {
+            "title": "Product Personalization: Usage Data",
+            "dataTypes": [
+              "Product Interaction"
+            ]
+          },
+          {
+            "title": "App Functionality: Diagnostics",
+            "dataTypes": [
+              "Crash Data",
+              "Performance Data",
+              "Other Diagnostic Data"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

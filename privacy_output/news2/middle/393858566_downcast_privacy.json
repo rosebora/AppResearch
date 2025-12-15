@@ -1,0 +1,49 @@
+{
+  "appid": 393858566,
+  "app_name": "Downcast",
+  "category": "news2",
+  "level": "middle",
+  "privacy": {
+    "header": null,
+    "cards": [
+      {
+        "title": "Data Not Linked to You",
+        "detail": "The following data, which may be collected but is not linked to your identity, may be used for the following purposes:",
+        "categories": [
+          {
+            "title": "Analytics: Usage Data",
+            "dataTypes": [
+              "Product Interaction"
+            ]
+          },
+          {
+            "title": "Analytics: Diagnostics",
+            "dataTypes": [
+              "Crash Data",
+              "Other Diagnostic Data"
+            ]
+          },
+          {
+            "title": "App Functionality: Identifiers",
+            "dataTypes": [
+              "User ID"
+            ]
+          },
+          {
+            "title": "App Functionality: Usage Data",
+            "dataTypes": [
+              "Product Interaction"
+            ]
+          },
+          {
+            "title": "App Functionality: Diagnostics",
+            "dataTypes": [
+              "Crash Data",
+              "Other Diagnostic Data"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

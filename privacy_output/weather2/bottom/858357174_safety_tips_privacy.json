@@ -1,0 +1,42 @@
+{
+  "appid": 858357174,
+  "app_name": "Safety Tips",
+  "category": "weather2",
+  "level": "bottom",
+  "privacy": {
+    "header": null,
+    "cards": [
+      {
+        "title": "Data Not Linked to You",
+        "detail": "The following data, which may be collected but is not linked to your identity, may be used for the following purposes:",
+        "categories": [
+          {
+            "title": "Analytics: Usage Data",
+            "dataTypes": [
+              "Product Interaction"
+            ]
+          },
+          {
+            "title": "App Functionality: Location",
+            "dataTypes": [
+              "Coarse Location"
+            ]
+          },
+          {
+            "title": "App Functionality: Identifiers",
+            "dataTypes": [
+              "User ID",
+              "Device ID"
+            ]
+          },
+          {
+            "title": "App Functionality: Usage Data",
+            "dataTypes": [
+              "Product Interaction"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "appid": 1553740877,
+  "app_name": "DMV Practice Test \u25cb 2025",
+  "category": "education2",
+  "level": "bottom",
+  "privacy": {
+    "header": null,
+    "cards": [
+      {
+        "title": "Data Linked to You",
+        "detail": "The following data, which may be collected and linked to your identity, may be used for the following purposes:",
+        "categories": [
+          {
+            "title": "Analytics: Diagnostics",
+            "dataTypes": [
+              "Performance Data"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Data Not Linked to You",
+        "detail": "The following data, which may be collected but is not linked to your identity, may be used for the following purposes:",
+        "categories": [
+          {
+            "title": "Analytics: Diagnostics",
+            "dataTypes": [
+              "Crash Data"
+            ]
+          },
+          {
+            "title": "App Functionality: Diagnostics",
+            "dataTypes": [
+              "Crash Data"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

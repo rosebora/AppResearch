@@ -1,0 +1,16 @@
+{
+  "appid": 6467652982,
+  "app_name": "Jubilee25",
+  "category": "news2",
+  "level": "middle",
+  "privacy": {
+    "header": null,
+    "cards": [
+      {
+        "title": "Data Not Collected",
+        "detail": "The developer does not collect any data from this app.",
+        "categories": []
+      }
+    ]
+  }
+}

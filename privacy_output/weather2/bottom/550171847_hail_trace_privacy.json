@@ -1,0 +1,89 @@
+{
+  "appid": 550171847,
+  "app_name": "Hail Trace",
+  "category": "weather2",
+  "level": "bottom",
+  "privacy": {
+    "header": null,
+    "cards": [
+      {
+        "title": "Data Linked to You",
+        "detail": "The following data, which may be collected and linked to your identity, may be used for the following purposes:",
+        "categories": [
+          {
+            "title": "Developer\u00e2\u0080\u0099s Advertising or Marketing: Contact Info",
+            "dataTypes": [
+              "Physical Address",
+              "Email Address",
+              "Name",
+              "Phone Number"
+            ]
+          },
+          {
+            "title": "Analytics: Contact Info",
+            "dataTypes": [
+              "Physical Address",
+              "Email Address",
+              "Phone Number"
+            ]
+          },
+          {
+            "title": "Analytics: Usage Data",
+            "dataTypes": [
+              "Product Interaction"
+            ]
+          },
+          {
+            "title": "Product Personalization: Contact Info",
+            "dataTypes": [
+              "Physical Address",
+              "Name",
+              "Phone Number"
+            ]
+          },
+          {
+            "title": "Product Personalization: Usage Data",
+            "dataTypes": [
+              "Product Interaction"
+            ]
+          },
+          {
+            "title": "App Functionality: Contact Info",
+            "dataTypes": [
+              "Physical Address",
+              "Email Address",
+              "Name",
+              "Phone Number"
+            ]
+          },
+          {
+            "title": "App Functionality: Usage Data",
+            "dataTypes": [
+              "Product Interaction"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Data Not Linked to You",
+        "detail": "The following data, which may be collected but is not linked to your identity, may be used for the following purposes:",
+        "categories": [
+          {
+            "title": "Analytics: Diagnostics",
+            "dataTypes": [
+              "Crash Data",
+              "Performance Data"
+            ]
+          },
+          {
+            "title": "App Functionality: Diagnostics",
+            "dataTypes": [
+              "Crash Data",
+              "Performance Data"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

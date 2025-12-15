@@ -1,0 +1,90 @@
+{
+  "appid": 6510931792,
+  "app_name": "Norwegian Cruise Line",
+  "category": "travel2",
+  "level": "middle",
+  "privacy": {
+    "header": null,
+    "cards": [
+      {
+        "title": "Data Linked to You",
+        "detail": "The following data, which may be collected and linked to your identity, may be used for the following purposes:",
+        "categories": [
+          {
+            "title": "Analytics: Contact Info",
+            "dataTypes": [
+              "Physical Address",
+              "Email Address",
+              "Name"
+            ]
+          },
+          {
+            "title": "Analytics: Identifiers",
+            "dataTypes": [
+              "User ID"
+            ]
+          },
+          {
+            "title": "Product Personalization: Contact Info",
+            "dataTypes": [
+              "Physical Address",
+              "Email Address",
+              "Name"
+            ]
+          },
+          {
+            "title": "Product Personalization: Identifiers",
+            "dataTypes": [
+              "User ID"
+            ]
+          },
+          {
+            "title": "App Functionality: Contact Info",
+            "dataTypes": [
+              "Physical Address",
+              "Email Address",
+              "Name"
+            ]
+          },
+          {
+            "title": "App Functionality: Identifiers",
+            "dataTypes": [
+              "User ID"
+            ]
+          },
+          {
+            "title": "App Functionality: Sensitive Info",
+            "dataTypes": [
+              "Sensitive Info"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Data Not Linked to You",
+        "detail": "The following data, which may be collected but is not linked to your identity, may be used for the following purposes:",
+        "categories": [
+          {
+            "title": "Analytics: Diagnostics",
+            "dataTypes": [
+              "Crash Data",
+              "Performance Data"
+            ]
+          },
+          {
+            "title": "App Functionality: Financial Info",
+            "dataTypes": [
+              "Payment Info"
+            ]
+          },
+          {
+            "title": "App Functionality: Location",
+            "dataTypes": [
+              "Coarse Location"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

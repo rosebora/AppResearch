@@ -1,0 +1,42 @@
+{
+  "appid": 6742335623,
+  "app_name": "The Free Press",
+  "category": "news2",
+  "level": "bottom",
+  "privacy": {
+    "header": null,
+    "cards": [
+      {
+        "title": "Data Not Linked to You",
+        "detail": "The following data, which may be collected but is not linked to your identity, may be used for the following purposes:",
+        "categories": [
+          {
+            "title": "Analytics: Identifiers",
+            "dataTypes": [
+              "User ID"
+            ]
+          },
+          {
+            "title": "Analytics: Usage Data",
+            "dataTypes": [
+              "Product Interaction"
+            ]
+          },
+          {
+            "title": "Analytics: Diagnostics",
+            "dataTypes": [
+              "Crash Data",
+              "Performance Data"
+            ]
+          },
+          {
+            "title": "App Functionality: Identifiers",
+            "dataTypes": [
+              "User ID"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

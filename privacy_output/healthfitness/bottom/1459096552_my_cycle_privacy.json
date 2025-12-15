@@ -1,0 +1,47 @@
+{
+  "appid": 1459096552,
+  "app_name": "My Cycle",
+  "category": "healthfitness",
+  "level": "bottom",
+  "privacy": {
+    "header": null,
+    "cards": [
+      {
+        "title": "Data Not Linked to You",
+        "detail": "The following data, which may be collected but is not linked to your identity, may be used for the following purposes:",
+        "categories": [
+          {
+            "title": "Analytics: Health & Fitness",
+            "dataTypes": [
+              "Health"
+            ]
+          },
+          {
+            "title": "Analytics: User Content",
+            "dataTypes": [
+              "Customer Support"
+            ]
+          },
+          {
+            "title": "Analytics: Identifiers",
+            "dataTypes": [
+              "Device ID"
+            ]
+          },
+          {
+            "title": "Analytics: Usage Data",
+            "dataTypes": [
+              "Product Interaction"
+            ]
+          },
+          {
+            "title": "Analytics: Diagnostics",
+            "dataTypes": [
+              "Crash Data"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

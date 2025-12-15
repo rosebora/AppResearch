@@ -1,0 +1,96 @@
+{
+  "appid": 6446930976,
+  "app_name": "Solvely - AI Study Companion",
+  "category": "education2",
+  "level": "top",
+  "privacy": {
+    "header": null,
+    "cards": [
+      {
+        "title": "Data Used to Track You",
+        "detail": "The following data may be used to track you across apps and websites owned by other companies:",
+        "categories": [
+          {
+            "title": "Identifiers",
+            "dataTypes": [
+              "Identifiers"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Data Linked to You",
+        "detail": "The following data, which may be collected and linked to your identity, may be used for the following purposes:",
+        "categories": [
+          {
+            "title": "App Functionality: Purchases",
+            "dataTypes": [
+              "Purchase History"
+            ]
+          },
+          {
+            "title": "App Functionality: Identifiers",
+            "dataTypes": [
+              "User ID",
+              "Device ID"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Data Not Linked to You",
+        "detail": "The following data, which may be collected but is not linked to your identity, may be used for the following purposes:",
+        "categories": [
+          {
+            "title": "Analytics: Usage Data",
+            "dataTypes": [
+              "Product Interaction",
+              "Other Usage Data"
+            ]
+          },
+          {
+            "title": "Analytics: Diagnostics",
+            "dataTypes": [
+              "Crash Data",
+              "Performance Data",
+              "Other Diagnostic Data"
+            ]
+          },
+          {
+            "title": "Analytics: Other Data",
+            "dataTypes": [
+              "Other Data Types"
+            ]
+          },
+          {
+            "title": "App Functionality: User Content",
+            "dataTypes": [
+              "Photos or Videos"
+            ]
+          },
+          {
+            "title": "App Functionality: Usage Data",
+            "dataTypes": [
+              "Product Interaction",
+              "Other Usage Data"
+            ]
+          },
+          {
+            "title": "App Functionality: Diagnostics",
+            "dataTypes": [
+              "Crash Data",
+              "Performance Data",
+              "Other Diagnostic Data"
+            ]
+          },
+          {
+            "title": "App Functionality: Other Data",
+            "dataTypes": [
+              "Other Data Types"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

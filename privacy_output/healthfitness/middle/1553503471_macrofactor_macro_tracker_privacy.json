@@ -1,0 +1,121 @@
+{
+  "appid": 1553503471,
+  "app_name": "MacroFactor - Macro Tracker",
+  "category": "healthfitness",
+  "level": "middle",
+  "privacy": {
+    "header": null,
+    "cards": [
+      {
+        "title": "Data Linked to You",
+        "detail": "The following data, which may be collected and linked to your identity, may be used for the following purposes:",
+        "categories": [
+          {
+            "title": "Developer\u00e2\u0080\u0099s Advertising or Marketing: Purchases",
+            "dataTypes": [
+              "Purchase History"
+            ]
+          },
+          {
+            "title": "Developer\u00e2\u0080\u0099s Advertising or Marketing: Contact Info",
+            "dataTypes": [
+              "Email Address"
+            ]
+          },
+          {
+            "title": "Analytics: Health & Fitness",
+            "dataTypes": [
+              "Health",
+              "Fitness"
+            ]
+          },
+          {
+            "title": "Analytics: Purchases",
+            "dataTypes": [
+              "Purchase History"
+            ]
+          },
+          {
+            "title": "Analytics: Contact Info",
+            "dataTypes": [
+              "Email Address",
+              "Name"
+            ]
+          },
+          {
+            "title": "Analytics: Identifiers",
+            "dataTypes": [
+              "User ID"
+            ]
+          },
+          {
+            "title": "Analytics: Usage Data",
+            "dataTypes": [
+              "Product Interaction",
+              "Other Usage Data"
+            ]
+          },
+          {
+            "title": "Analytics: Diagnostics",
+            "dataTypes": [
+              "Crash Data",
+              "Performance Data"
+            ]
+          },
+          {
+            "title": "Product Personalization: Purchases",
+            "dataTypes": [
+              "Purchase History"
+            ]
+          },
+          {
+            "title": "App Functionality: Health & Fitness",
+            "dataTypes": [
+              "Health",
+              "Fitness"
+            ]
+          },
+          {
+            "title": "App Functionality: Purchases",
+            "dataTypes": [
+              "Purchase History"
+            ]
+          },
+          {
+            "title": "App Functionality: Contact Info",
+            "dataTypes": [
+              "Email Address",
+              "Name"
+            ]
+          },
+          {
+            "title": "App Functionality: User Content",
+            "dataTypes": [
+              "Photos or Videos"
+            ]
+          },
+          {
+            "title": "App Functionality: Identifiers",
+            "dataTypes": [
+              "User ID"
+            ]
+          },
+          {
+            "title": "App Functionality: Usage Data",
+            "dataTypes": [
+              "Product Interaction",
+              "Other Usage Data"
+            ]
+          },
+          {
+            "title": "App Functionality: Diagnostics",
+            "dataTypes": [
+              "Crash Data",
+              "Performance Data"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

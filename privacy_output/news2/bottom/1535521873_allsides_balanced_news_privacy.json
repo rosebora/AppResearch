@@ -1,0 +1,69 @@
+{
+  "appid": 1535521873,
+  "app_name": "AllSides - Balanced News",
+  "category": "news2",
+  "level": "bottom",
+  "privacy": {
+    "header": null,
+    "cards": [
+      {
+        "title": "Data Linked to You",
+        "detail": "The following data, which may be collected and linked to your identity, may be used for the following purposes:",
+        "categories": [
+          {
+            "title": "App Functionality: Contact Info",
+            "dataTypes": [
+              "Email Address",
+              "Name"
+            ]
+          },
+          {
+            "title": "App Functionality: User Content",
+            "dataTypes": [
+              "Other User Content"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Data Not Linked to You",
+        "detail": "The following data, which may be collected but is not linked to your identity, may be used for the following purposes:",
+        "categories": [
+          {
+            "title": "Third-Party Advertising: Usage Data",
+            "dataTypes": [
+              "Advertising Data"
+            ]
+          },
+          {
+            "title": "Analytics: Identifiers",
+            "dataTypes": [
+              "User ID",
+              "Device ID"
+            ]
+          },
+          {
+            "title": "Analytics: Usage Data",
+            "dataTypes": [
+              "Product Interaction"
+            ]
+          },
+          {
+            "title": "Analytics: Diagnostics",
+            "dataTypes": [
+              "Crash Data",
+              "Performance Data",
+              "Other Diagnostic Data"
+            ]
+          },
+          {
+            "title": "App Functionality: Identifiers",
+            "dataTypes": [
+              "User ID"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

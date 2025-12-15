@@ -1,0 +1,91 @@
+{
+  "appid": 632761100,
+  "app_name": "The Boston Globe",
+  "category": "news2",
+  "level": "bottom",
+  "privacy": {
+    "header": null,
+    "cards": [
+      {
+        "title": "Data Used to Track You",
+        "detail": "The following data may be used to track you across apps and websites owned by other companies:",
+        "categories": [
+          {
+            "title": "Usage Data",
+            "dataTypes": [
+              "Usage Data"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Data Linked to You",
+        "detail": "The following data, which may be collected and linked to your identity, may be used for the following purposes:",
+        "categories": [
+          {
+            "title": "Third-Party Advertising: Usage Data",
+            "dataTypes": [
+              "Advertising Data"
+            ]
+          },
+          {
+            "title": "Analytics: User Content",
+            "dataTypes": [
+              "Customer Support"
+            ]
+          },
+          {
+            "title": "Analytics: Identifiers",
+            "dataTypes": [
+              "User ID"
+            ]
+          },
+          {
+            "title": "Analytics: Diagnostics",
+            "dataTypes": [
+              "Crash Data",
+              "Performance Data"
+            ]
+          },
+          {
+            "title": "App Functionality: Contact Info",
+            "dataTypes": [
+              "Email Address"
+            ]
+          },
+          {
+            "title": "App Functionality: Identifiers",
+            "dataTypes": [
+              "User ID"
+            ]
+          },
+          {
+            "title": "App Functionality: Diagnostics",
+            "dataTypes": [
+              "Crash Data",
+              "Performance Data"
+            ]
+          },
+          {
+            "title": "Other Purposes: Contact Info",
+            "dataTypes": [
+              "Email Address"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Data Not Linked to You",
+        "detail": "The following data, which may be collected but is not linked to your identity, may be used for the following purposes:",
+        "categories": [
+          {
+            "title": "Analytics: Usage Data",
+            "dataTypes": [
+              "Product Interaction"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

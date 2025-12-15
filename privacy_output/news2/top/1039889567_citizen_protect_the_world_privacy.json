@@ -1,0 +1,63 @@
+{
+  "appid": 1039889567,
+  "app_name": "Citizen: Protect The World",
+  "category": "news2",
+  "level": "top",
+  "privacy": {
+    "header": null,
+    "cards": [
+      {
+        "title": "Data Linked to You",
+        "detail": "The following data, which may be collected and linked to your identity, may be used for the following purposes:",
+        "categories": [
+          {
+            "title": "Analytics: Usage Data",
+            "dataTypes": [
+              "Product Interaction"
+            ]
+          },
+          {
+            "title": "App Functionality: Location",
+            "dataTypes": [
+              "Precise Location"
+            ]
+          },
+          {
+            "title": "App Functionality: Contact Info",
+            "dataTypes": [
+              "Email Address",
+              "Name",
+              "Phone Number"
+            ]
+          },
+          {
+            "title": "App Functionality: Contacts",
+            "dataTypes": [
+              "Contacts"
+            ]
+          },
+          {
+            "title": "App Functionality: Identifiers",
+            "dataTypes": [
+              "User ID",
+              "Device ID"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Data Not Linked to You",
+        "detail": "The following data, which may be collected but is not linked to your identity, may be used for the following purposes:",
+        "categories": [
+          {
+            "title": "App Functionality: Diagnostics",
+            "dataTypes": [
+              "Crash Data",
+              "Performance Data"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

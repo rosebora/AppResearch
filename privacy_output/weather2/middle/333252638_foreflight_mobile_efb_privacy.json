@@ -1,0 +1,75 @@
+{
+  "appid": 333252638,
+  "app_name": "ForeFlight Mobile EFB",
+  "category": "weather2",
+  "level": "middle",
+  "privacy": {
+    "header": null,
+    "cards": [
+      {
+        "title": "Data Linked to You",
+        "detail": "The following data, which may be collected and linked to your identity, may be used for the following purposes:",
+        "categories": [
+          {
+            "title": "Developer\u00e2\u0080\u0099s Advertising or Marketing: Usage Data",
+            "dataTypes": [
+              "Product Interaction"
+            ]
+          },
+          {
+            "title": "Analytics: Identifiers",
+            "dataTypes": [
+              "User ID",
+              "Device ID"
+            ]
+          },
+          {
+            "title": "Analytics: Usage Data",
+            "dataTypes": [
+              "Product Interaction"
+            ]
+          },
+          {
+            "title": "Analytics: Diagnostics",
+            "dataTypes": [
+              "Crash Data",
+              "Performance Data",
+              "Other Diagnostic Data"
+            ]
+          },
+          {
+            "title": "Product Personalization: Contact Info",
+            "dataTypes": [
+              "Email Address"
+            ]
+          },
+          {
+            "title": "Product Personalization: Identifiers",
+            "dataTypes": [
+              "User ID"
+            ]
+          },
+          {
+            "title": "App Functionality: Location",
+            "dataTypes": [
+              "Precise Location"
+            ]
+          },
+          {
+            "title": "App Functionality: Contact Info",
+            "dataTypes": [
+              "Email Address"
+            ]
+          },
+          {
+            "title": "App Functionality: Identifiers",
+            "dataTypes": [
+              "User ID",
+              "Device ID"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "appid": 1581650857,
+  "app_name": "Substack",
+  "category": "news2",
+  "level": "top",
+  "privacy": {
+    "header": null,
+    "cards": [
+      {
+        "title": "Data Linked to You",
+        "detail": "The following data, which may be collected and linked to your identity, may be used for the following purposes:",
+        "categories": [
+          {
+            "title": "Analytics: Identifiers",
+            "dataTypes": [
+              "User ID"
+            ]
+          },
+          {
+            "title": "Analytics: Usage Data",
+            "dataTypes": [
+              "Product Interaction"
+            ]
+          },
+          {
+            "title": "Analytics: Diagnostics",
+            "dataTypes": [
+              "Crash Data",
+              "Performance Data",
+              "Other Diagnostic Data"
+            ]
+          },
+          {
+            "title": "App Functionality: Contact Info",
+            "dataTypes": [
+              "Email Address",
+              "Name"
+            ]
+          },
+          {
+            "title": "App Functionality: User Content",
+            "dataTypes": [
+              "Other User Content"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Data Not Linked to You",
+        "detail": "The following data, which may be collected but is not linked to your identity, may be used for the following purposes:",
+        "categories": [
+          {
+            "title": "App Functionality: User Content",
+            "dataTypes": [
+              "Photos or Videos"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

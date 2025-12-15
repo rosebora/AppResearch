@@ -1,0 +1,8 @@
+__pycache__/
+.claude/
+.venv/
+CLAUDE.md
+.DS_Store
+tracker-radar/
+trial/
+data_collection/

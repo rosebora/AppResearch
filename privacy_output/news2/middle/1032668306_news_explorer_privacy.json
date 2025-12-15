@@ -1,0 +1,16 @@
+{
+  "appid": 1032668306,
+  "app_name": "News Explorer",
+  "category": "news2",
+  "level": "middle",
+  "privacy": {
+    "header": null,
+    "cards": [
+      {
+        "title": "Data Not Collected",
+        "detail": "The developer does not collect any data from this app.",
+        "categories": []
+      }
+    ]
+  }
+}

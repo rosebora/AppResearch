@@ -1,0 +1,159 @@
+{
+  "appid": 6746114452,
+  "app_name": "CrimeRadar",
+  "category": "news2",
+  "level": "top",
+  "privacy": {
+    "header": null,
+    "cards": [
+      {
+        "title": "Data Linked to You",
+        "detail": "The following data, which may be collected and linked to your identity, may be used for the following purposes:",
+        "categories": [
+          {
+            "title": "Analytics: Contact Info",
+            "dataTypes": [
+              "Email Address"
+            ]
+          },
+          {
+            "title": "Analytics: User Content",
+            "dataTypes": [
+              "Photos or Videos",
+              "Customer Support",
+              "Other User Content"
+            ]
+          },
+          {
+            "title": "Analytics: Search History",
+            "dataTypes": [
+              "Search History"
+            ]
+          },
+          {
+            "title": "Analytics: Identifiers",
+            "dataTypes": [
+              "User ID",
+              "Device ID"
+            ]
+          },
+          {
+            "title": "Analytics: Usage Data",
+            "dataTypes": [
+              "Product Interaction",
+              "Advertising Data"
+            ]
+          },
+          {
+            "title": "Analytics: Other Data",
+            "dataTypes": [
+              "Other Data Types"
+            ]
+          },
+          {
+            "title": "Product Personalization: Location",
+            "dataTypes": [
+              "Precise Location"
+            ]
+          },
+          {
+            "title": "Product Personalization: Contact Info",
+            "dataTypes": [
+              "Email Address"
+            ]
+          },
+          {
+            "title": "Product Personalization: Search History",
+            "dataTypes": [
+              "Search History"
+            ]
+          },
+          {
+            "title": "Product Personalization: Identifiers",
+            "dataTypes": [
+              "User ID",
+              "Device ID"
+            ]
+          },
+          {
+            "title": "Product Personalization: Usage Data",
+            "dataTypes": [
+              "Product Interaction"
+            ]
+          },
+          {
+            "title": "Product Personalization: Other Data",
+            "dataTypes": [
+              "Other Data Types"
+            ]
+          },
+          {
+            "title": "App Functionality: Contact Info",
+            "dataTypes": [
+              "Email Address"
+            ]
+          },
+          {
+            "title": "App Functionality: User Content",
+            "dataTypes": [
+              "Photos or Videos",
+              "Customer Support",
+              "Other User Content"
+            ]
+          },
+          {
+            "title": "App Functionality: Search History",
+            "dataTypes": [
+              "Search History"
+            ]
+          },
+          {
+            "title": "App Functionality: Identifiers",
+            "dataTypes": [
+              "User ID",
+              "Device ID"
+            ]
+          },
+          {
+            "title": "App Functionality: Usage Data",
+            "dataTypes": [
+              "Product Interaction",
+              "Advertising Data"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Data Not Linked to You",
+        "detail": "The following data, which may be collected but is not linked to your identity, may be used for the following purposes:",
+        "categories": [
+          {
+            "title": "Analytics: Location",
+            "dataTypes": [
+              "Precise Location"
+            ]
+          },
+          {
+            "title": "Analytics: Diagnostics",
+            "dataTypes": [
+              "Performance Data",
+              "Other Diagnostic Data"
+            ]
+          },
+          {
+            "title": "App Functionality: Location",
+            "dataTypes": [
+              "Precise Location"
+            ]
+          },
+          {
+            "title": "App Functionality: Diagnostics",
+            "dataTypes": [
+              "Crash Data"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

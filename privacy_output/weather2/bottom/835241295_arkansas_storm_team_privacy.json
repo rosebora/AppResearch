@@ -1,0 +1,118 @@
+{
+  "appid": 835241295,
+  "app_name": "Arkansas Storm Team",
+  "category": "weather2",
+  "level": "bottom",
+  "privacy": {
+    "header": null,
+    "cards": [
+      {
+        "title": "Data Used to Track You",
+        "detail": "The following data may be used to track you across apps and websites owned by other companies:",
+        "categories": [
+          {
+            "title": "Location",
+            "dataTypes": [
+              "Location"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Data Not Linked to You",
+        "detail": "The following data, which may be collected but is not linked to your identity, may be used for the following purposes:",
+        "categories": [
+          {
+            "title": "Third-Party Advertising: Location",
+            "dataTypes": [
+              "Precise Location"
+            ]
+          },
+          {
+            "title": "Third-Party Advertising: Identifiers",
+            "dataTypes": [
+              "Device ID"
+            ]
+          },
+          {
+            "title": "Third-Party Advertising: Usage Data",
+            "dataTypes": [
+              "Advertising Data"
+            ]
+          },
+          {
+            "title": "Third-Party Advertising: Diagnostics",
+            "dataTypes": [
+              "Crash Data",
+              "Performance Data"
+            ]
+          },
+          {
+            "title": "Analytics: Location",
+            "dataTypes": [
+              "Precise Location"
+            ]
+          },
+          {
+            "title": "Analytics: User Content",
+            "dataTypes": [
+              "Photos or Videos"
+            ]
+          },
+          {
+            "title": "Analytics: Identifiers",
+            "dataTypes": [
+              "Device ID"
+            ]
+          },
+          {
+            "title": "Analytics: Usage Data",
+            "dataTypes": [
+              "Product Interaction",
+              "Advertising Data"
+            ]
+          },
+          {
+            "title": "Analytics: Diagnostics",
+            "dataTypes": [
+              "Crash Data",
+              "Performance Data"
+            ]
+          },
+          {
+            "title": "App Functionality: Location",
+            "dataTypes": [
+              "Precise Location"
+            ]
+          },
+          {
+            "title": "App Functionality: User Content",
+            "dataTypes": [
+              "Photos or Videos"
+            ]
+          },
+          {
+            "title": "App Functionality: Identifiers",
+            "dataTypes": [
+              "Device ID"
+            ]
+          },
+          {
+            "title": "App Functionality: Usage Data",
+            "dataTypes": [
+              "Product Interaction",
+              "Advertising Data"
+            ]
+          },
+          {
+            "title": "App Functionality: Diagnostics",
+            "dataTypes": [
+              "Crash Data",
+              "Performance Data"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

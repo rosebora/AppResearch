@@ -1,0 +1,16 @@
+{
+  "appid": 6755919428,
+  "app_name": "Weather ..",
+  "category": "weather2",
+  "level": "bottom",
+  "privacy": {
+    "header": null,
+    "cards": [
+      {
+        "title": "Data Not Collected",
+        "detail": "The developer does not collect any data from this app.",
+        "categories": []
+      }
+    ]
+  }
+}

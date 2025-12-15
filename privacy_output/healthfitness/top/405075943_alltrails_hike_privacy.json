@@ -1,0 +1,150 @@
+{
+  "appid": 405075943,
+  "app_name": "AllTrails: Hike",
+  "category": "healthfitness",
+  "level": "top",
+  "privacy": {
+    "header": null,
+    "cards": [
+      {
+        "title": "Data Linked to You",
+        "detail": "The following data, which may be collected and linked to your identity, may be used for the following purposes:",
+        "categories": [
+          {
+            "title": "Developer\u00e2\u0080\u0099s Advertising or Marketing: Contact Info",
+            "dataTypes": [
+              "Email Address"
+            ]
+          },
+          {
+            "title": "Developer\u00e2\u0080\u0099s Advertising or Marketing: Identifiers",
+            "dataTypes": [
+              "User ID"
+            ]
+          },
+          {
+            "title": "Analytics: Location",
+            "dataTypes": [
+              "Precise Location",
+              "Coarse Location"
+            ]
+          },
+          {
+            "title": "Analytics: Identifiers",
+            "dataTypes": [
+              "User ID",
+              "Device ID"
+            ]
+          },
+          {
+            "title": "Analytics: Usage Data",
+            "dataTypes": [
+              "Product Interaction"
+            ]
+          },
+          {
+            "title": "Analytics: Diagnostics",
+            "dataTypes": [
+              "Crash Data",
+              "Performance Data"
+            ]
+          },
+          {
+            "title": "Product Personalization: Location",
+            "dataTypes": [
+              "Precise Location",
+              "Coarse Location"
+            ]
+          },
+          {
+            "title": "Product Personalization: Contacts",
+            "dataTypes": [
+              "Contacts"
+            ]
+          },
+          {
+            "title": "Product Personalization: Identifiers",
+            "dataTypes": [
+              "User ID"
+            ]
+          },
+          {
+            "title": "Product Personalization: Usage Data",
+            "dataTypes": [
+              "Product Interaction"
+            ]
+          },
+          {
+            "title": "App Functionality: Location",
+            "dataTypes": [
+              "Coarse Location"
+            ]
+          },
+          {
+            "title": "App Functionality: Contact Info",
+            "dataTypes": [
+              "Email Address",
+              "Name",
+              "Phone Number"
+            ]
+          },
+          {
+            "title": "App Functionality: Contacts",
+            "dataTypes": [
+              "Contacts"
+            ]
+          },
+          {
+            "title": "App Functionality: Identifiers",
+            "dataTypes": [
+              "User ID"
+            ]
+          },
+          {
+            "title": "App Functionality: Usage Data",
+            "dataTypes": [
+              "Product Interaction"
+            ]
+          },
+          {
+            "title": "App Functionality: Diagnostics",
+            "dataTypes": [
+              "Crash Data",
+              "Performance Data"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Data Not Linked to You",
+        "detail": "The following data, which may be collected but is not linked to your identity, may be used for the following purposes:",
+        "categories": [
+          {
+            "title": "Third-Party Advertising: Usage Data",
+            "dataTypes": [
+              "Advertising Data"
+            ]
+          },
+          {
+            "title": "Developer\u00e2\u0080\u0099s Advertising or Marketing: Usage Data",
+            "dataTypes": [
+              "Advertising Data"
+            ]
+          },
+          {
+            "title": "Analytics: Search History",
+            "dataTypes": [
+              "Search History"
+            ]
+          },
+          {
+            "title": "Analytics: Usage Data",
+            "dataTypes": [
+              "Advertising Data"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

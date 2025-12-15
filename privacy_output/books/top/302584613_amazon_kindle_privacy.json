@@ -1,0 +1,266 @@
+{
+  "appid": 302584613,
+  "app_name": "Amazon Kindle",
+  "category": "books",
+  "level": "top",
+  "privacy": {
+    "header": null,
+    "cards": [
+      {
+        "title": "Data Linked to You",
+        "detail": "The following data, which may be collected and linked to your identity, may be used for the following purposes:",
+        "categories": [
+          {
+            "title": "Developer\u00e2\u0080\u0099s Advertising or Marketing: Location",
+            "dataTypes": [
+              "Coarse Location"
+            ]
+          },
+          {
+            "title": "Developer\u00e2\u0080\u0099s Advertising or Marketing: Contact Info",
+            "dataTypes": [
+              "Email Address",
+              "Name",
+              "Phone Number"
+            ]
+          },
+          {
+            "title": "Developer\u00e2\u0080\u0099s Advertising or Marketing: Search History",
+            "dataTypes": [
+              "Search History"
+            ]
+          },
+          {
+            "title": "Developer\u00e2\u0080\u0099s Advertising or Marketing: Identifiers",
+            "dataTypes": [
+              "User ID",
+              "Device ID"
+            ]
+          },
+          {
+            "title": "Developer\u00e2\u0080\u0099s Advertising or Marketing: Usage Data",
+            "dataTypes": [
+              "Product Interaction"
+            ]
+          },
+          {
+            "title": "Analytics: Purchases",
+            "dataTypes": [
+              "Purchase History"
+            ]
+          },
+          {
+            "title": "Analytics: Contact Info",
+            "dataTypes": [
+              "Email Address",
+              "Name",
+              "Phone Number"
+            ]
+          },
+          {
+            "title": "Analytics: User Content",
+            "dataTypes": [
+              "Customer Support",
+              "Other User Content"
+            ]
+          },
+          {
+            "title": "Analytics: Search History",
+            "dataTypes": [
+              "Search History"
+            ]
+          },
+          {
+            "title": "Analytics: Identifiers",
+            "dataTypes": [
+              "User ID",
+              "Device ID"
+            ]
+          },
+          {
+            "title": "Analytics: Usage Data",
+            "dataTypes": [
+              "Product Interaction",
+              "Other Usage Data"
+            ]
+          },
+          {
+            "title": "Analytics: Diagnostics",
+            "dataTypes": [
+              "Crash Data",
+              "Performance Data",
+              "Other Diagnostic Data"
+            ]
+          },
+          {
+            "title": "Analytics: Other Data",
+            "dataTypes": [
+              "Other Data Types"
+            ]
+          },
+          {
+            "title": "Product Personalization: Purchases",
+            "dataTypes": [
+              "Purchase History"
+            ]
+          },
+          {
+            "title": "Product Personalization: Contact Info",
+            "dataTypes": [
+              "Name"
+            ]
+          },
+          {
+            "title": "Product Personalization: User Content",
+            "dataTypes": [
+              "Photos or Videos",
+              "Other User Content"
+            ]
+          },
+          {
+            "title": "Product Personalization: Search History",
+            "dataTypes": [
+              "Search History"
+            ]
+          },
+          {
+            "title": "Product Personalization: Identifiers",
+            "dataTypes": [
+              "User ID",
+              "Device ID"
+            ]
+          },
+          {
+            "title": "Product Personalization: Usage Data",
+            "dataTypes": [
+              "Product Interaction"
+            ]
+          },
+          {
+            "title": "Product Personalization: Other Data",
+            "dataTypes": [
+              "Other Data Types"
+            ]
+          },
+          {
+            "title": "App Functionality: Purchases",
+            "dataTypes": [
+              "Purchase History"
+            ]
+          },
+          {
+            "title": "App Functionality: Contact Info",
+            "dataTypes": [
+              "Email Address",
+              "Name",
+              "Phone Number"
+            ]
+          },
+          {
+            "title": "App Functionality: User Content",
+            "dataTypes": [
+              "Photos or Videos",
+              "Customer Support",
+              "Other User Content"
+            ]
+          },
+          {
+            "title": "App Functionality: Search History",
+            "dataTypes": [
+              "Search History"
+            ]
+          },
+          {
+            "title": "App Functionality: Identifiers",
+            "dataTypes": [
+              "User ID",
+              "Device ID"
+            ]
+          },
+          {
+            "title": "App Functionality: Usage Data",
+            "dataTypes": [
+              "Product Interaction",
+              "Other Usage Data"
+            ]
+          },
+          {
+            "title": "App Functionality: Diagnostics",
+            "dataTypes": [
+              "Crash Data",
+              "Performance Data",
+              "Other Diagnostic Data"
+            ]
+          },
+          {
+            "title": "App Functionality: Other Data",
+            "dataTypes": [
+              "Other Data Types"
+            ]
+          },
+          {
+            "title": "Other Purposes: Purchases",
+            "dataTypes": [
+              "Purchase History"
+            ]
+          },
+          {
+            "title": "Other Purposes: Location",
+            "dataTypes": [
+              "Coarse Location"
+            ]
+          },
+          {
+            "title": "Other Purposes: Contact Info",
+            "dataTypes": [
+              "Email Address",
+              "Name",
+              "Phone Number"
+            ]
+          },
+          {
+            "title": "Other Purposes: User Content",
+            "dataTypes": [
+              "Customer Support",
+              "Other User Content"
+            ]
+          },
+          {
+            "title": "Other Purposes: Search History",
+            "dataTypes": [
+              "Search History"
+            ]
+          },
+          {
+            "title": "Other Purposes: Identifiers",
+            "dataTypes": [
+              "User ID",
+              "Device ID"
+            ]
+          },
+          {
+            "title": "Other Purposes: Usage Data",
+            "dataTypes": [
+              "Product Interaction",
+              "Other Usage Data"
+            ]
+          },
+          {
+            "title": "Other Purposes: Diagnostics",
+            "dataTypes": [
+              "Crash Data",
+              "Performance Data",
+              "Other Diagnostic Data"
+            ]
+          },
+          {
+            "title": "Other Purposes: Other Data",
+            "dataTypes": [
+              "Other Data Types"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

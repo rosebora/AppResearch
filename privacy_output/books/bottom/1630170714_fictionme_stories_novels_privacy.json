@@ -1,0 +1,189 @@
+{
+  "appid": 1630170714,
+  "app_name": "FictionMe - Stories & Novels",
+  "category": "books",
+  "level": "bottom",
+  "privacy": {
+    "header": null,
+    "cards": [
+      {
+        "title": "Data Used to Track You",
+        "detail": "The following data may be used to track you across apps and websites owned by other companies:",
+        "categories": [
+          {
+            "title": "Purchases",
+            "dataTypes": [
+              "Purchases"
+            ]
+          },
+          {
+            "title": "Search History",
+            "dataTypes": [
+              "Search History"
+            ]
+          },
+          {
+            "title": "Browsing History",
+            "dataTypes": [
+              "Browsing History"
+            ]
+          },
+          {
+            "title": "Identifiers",
+            "dataTypes": [
+              "Identifiers"
+            ]
+          },
+          {
+            "title": "Usage Data",
+            "dataTypes": [
+              "Usage Data"
+            ]
+          },
+          {
+            "title": "Sensitive Info",
+            "dataTypes": [
+              "Sensitive Info"
+            ]
+          },
+          {
+            "title": "Diagnostics",
+            "dataTypes": [
+              "Diagnostics"
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Data Linked to You",
+        "detail": "The following data, which may be collected and linked to your identity, may be used for the following purposes:",
+        "categories": [
+          {
+            "title": "Analytics: Purchases",
+            "dataTypes": [
+              "Purchase History"
+            ]
+          },
+          {
+            "title": "Analytics: Search History",
+            "dataTypes": [
+              "Search History"
+            ]
+          },
+          {
+            "title": "Analytics: Browsing History",
+            "dataTypes": [
+              "Browsing History"
+            ]
+          },
+          {
+            "title": "Analytics: Identifiers",
+            "dataTypes": [
+              "User ID",
+              "Device ID"
+            ]
+          },
+          {
+            "title": "Analytics: Usage Data",
+            "dataTypes": [
+              "Product Interaction",
+              "Other Usage Data"
+            ]
+          },
+          {
+            "title": "Analytics: Sensitive Info",
+            "dataTypes": [
+              "Sensitive Info"
+            ]
+          },
+          {
+            "title": "Analytics: Diagnostics",
+            "dataTypes": [
+              "Crash Data",
+              "Performance Data",
+              "Other Diagnostic Data"
+            ]
+          },
+          {
+            "title": "Product Personalization: Purchases",
+            "dataTypes": [
+              "Purchase History"
+            ]
+          },
+          {
+            "title": "Product Personalization: Search History",
+            "dataTypes": [
+              "Search History"
+            ]
+          },
+          {
+            "title": "Product Personalization: Browsing History",
+            "dataTypes": [
+              "Browsing History"
+            ]
+          },
+          {
+            "title": "Product Personalization: Identifiers",
+            "dataTypes": [
+              "User ID",
+              "Device ID"
+            ]
+          },
+          {
+            "title": "Product Personalization: Usage Data",
+            "dataTypes": [
+              "Product Interaction",
+              "Other Usage Data"
+            ]
+          },
+          {
+            "title": "Product Personalization: Sensitive Info",
+            "dataTypes": [
+              "Sensitive Info"
+            ]
+          },
+          {
+            "title": "App Functionality: Purchases",
+            "dataTypes": [
+              "Purchase History"
+            ]
+          },
+          {
+            "title": "App Functionality: Search History",
+            "dataTypes": [
+              "Search History"
+            ]
+          },
+          {
+            "title": "App Functionality: Browsing History",
+            "dataTypes": [
+              "Browsing History"
+            ]
+          },
+          {
+            "title": "App Functionality: Identifiers",
+            "dataTypes": [
+              "User ID",
+              "Device ID"
+            ]
+          },
+          {
+            "title": "App Functionality: Usage Data",
+            "dataTypes": [
+              "Product Interaction",
+              "Other Usage Data"
+            ]
+          },
+          {
+            "title": "App Functionality: Diagnostics",
+            "dataTypes": [
+              "Crash Data",
+              "Performance Data",
+              "Other Diagnostic Data"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "appid": 1161387262,
+  "app_name": "Windy.com - Weather & Radar",
+  "category": "weather2",
+  "level": "top",
+  "privacy": {
+    "header": null,
+    "cards": [
+      {
+        "title": "Data Not Linked to You",
+        "detail": "The following data, which may be collected but is not linked to your identity, may be used for the following purposes:",
+        "categories": [
+          {
+            "title": "Developer\u00e2\u0080\u0099s Advertising or Marketing: User Content",
+            "dataTypes": [
+              "Other User Content"
+            ]
+          },
+          {
+            "title": "Analytics: User Content",
+            "dataTypes": [
+              "Other User Content"
+            ]
+          },
+          {
+            "title": "Product Personalization: Location",
+            "dataTypes": [
+              "Precise Location",
+              "Coarse Location"
+            ]
+          },
+          {
+            "title": "App Functionality: User Content",
+            "dataTypes": [
+              "Other User Content"
+            ]
+          },
+          {
+            "title": "App Functionality: Identifiers",
+            "dataTypes": [
+              "User ID",
+              "Device ID"
+            ]
+          },
+          {
+            "title": "App Functionality: Diagnostics",
+            "dataTypes": [
+              "Crash Data",
+              "Other Diagnostic Data"
+            ]
+          },
+          {
+            "title": "Other Purposes: User Content",
+            "dataTypes": [
+              "Customer Support"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
